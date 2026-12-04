@@ -740,26 +740,6 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8725&extensi
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8686&extension=ts&play_token=8qMkr5gsDg
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7841.jpg?82685" group-title="TR| TÜRKIYE  TV",TV 8 INT
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3366&extension=ts&play_token=Ej20in1NB7
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11516.jpg?22338" group-title="TR| TÜRKIYE  TV",TRT Diyanet TV 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=301132&extension=ts&play_token=Ahn33O51tt
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/918.png?82308" group-title="TR| TÜRKIYE  TV",TRT Turk 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4533&extension=ts&play_token=GvjLSwCa2A
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/486.png?14146" group-title="TR| TÜRKIYE  TV",TRT World 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4529&extension=ts&play_token=iRpmVyTZuJ
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/938.jpg?82535" group-title="TR| TÜRKIYE  TV",TGRT Belgesel
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3426&extension=ts&play_token=cb3FecTwcN
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/865.jpg?41543" group-title="TR| TÜRKIYE  TV",360 TV 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8687&extension=ts&play_token=joYwirljIy
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/978.jpg?ver=37556" group-title="TR| TÜRKIYE  TV",Al Turkmenia TV
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=764644&extension=ts&play_token=P36UbWF1zL
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1348.jpg?ver=75779" group-title="TR| TÜRKIYE  TV",TURKMENELI TV 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=764643&extension=ts&play_token=mKXZ1TGSBD
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/837.jpg?44592" group-title="TR| TÜRKIYE  TV",Blommberg HT 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=281791&extension=ts&play_token=JfpO7oExJz
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13558.jpg?55752" group-title="TR| TÜRKIYE  TV",BRT 1 KKTC 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3395&extension=ts&play_token=0CNcNXdEJl
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13558.jpg?55752" group-title="TR| TÜRKIYE  TV",BRT 2 KKTC 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3396&extension=ts&play_token=uKodve0KWl
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/951.jpg?7112" group-title="TR| TÜRKIYE  TV",Akit TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3430&extension=ts&play_token=AXQWIh5hmm
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/120/947.jpg?70667" group-title="TR| TÜRKIYE  TV",Kon TV 
@@ -782,6 +762,26 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8713&extensi
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3416&extension=ts&play_token=167n8NLcxG
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3131.jpg?53620" group-title="TR| TÜRKIYE  TV",RTV Kanal 23
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3415&extension=ts&play_token=zDWCWbIXl4
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11516.jpg?22338" group-title="TR| TÜRKIYE  TV",TRT Diyanet TV 
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=301132&extension=ts&play_token=Ahn33O51tt
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/918.png?82308" group-title="TR| TÜRKIYE  TV",TRT Turk 
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4533&extension=ts&play_token=GvjLSwCa2A
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/486.png?14146" group-title="TR| TÜRKIYE  TV",TRT World 
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4529&extension=ts&play_token=iRpmVyTZuJ
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/938.jpg?82535" group-title="TR| TÜRKIYE  TV",TGRT Belgesel
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3426&extension=ts&play_token=cb3FecTwcN
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/865.jpg?41543" group-title="TR| TÜRKIYE  TV",360 TV 
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8687&extension=ts&play_token=joYwirljIy
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/978.jpg?ver=37556" group-title="TR| TÜRKIYE  TV",Al Turkmenia TV
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=764644&extension=ts&play_token=P36UbWF1zL
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1348.jpg?ver=75779" group-title="TR| TÜRKIYE  TV",TURKMENELI TV 
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=764643&extension=ts&play_token=mKXZ1TGSBD
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/837.jpg?44592" group-title="TR| TÜRKIYE  TV",Blommberg HT 
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=281791&extension=ts&play_token=JfpO7oExJz
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13558.jpg?55752" group-title="TR| TÜRKIYE  TV",BRT 1 KKTC 
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3395&extension=ts&play_token=0CNcNXdEJl
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13558.jpg?55752" group-title="TR| TÜRKIYE  TV",BRT 2 KKTC 
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3396&extension=ts&play_token=uKodve0KWl
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/935.jpg?59752" group-title="TR| TÜRKIYE  TV",Sat 7 Turk
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3422&extension=ts&play_token=uJF7TLPvOK
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/948.jpg?54547" group-title="TR| TÜRKIYE  TV",HaberTurk
@@ -874,8 +874,6 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200309&exten
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200307&extension=ts&play_token=3a31GeDTv2
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13617.png?71867" group-title="TR| FIMLER ",8kGo SERIES SCI-FI 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=409743&extension=ts&play_token=AeQoZ4gNgo
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/4013.jpg?55879" group-title="TR| FIMLER ",MOVIE SMART CLASSIC 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200318&extension=ts&play_token=3QBsArQiKO
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11531.png?82251" group-title="TR| FIMLER ",SINEMA TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=508596&extension=ts&play_token=En45VLPaEZ
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11533.png?37048" group-title="TR| FIMLER ",SINEMA TV AILE 
@@ -1042,12 +1040,6 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401297&exten
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401293&extension=ts&play_token=xcg45ZHfLc
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11551.jpg?8118" group-title="TR| SPOR KANALI VIP",TR VIP: 8kGo MAX 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401298&extension=ts&play_token=Ok7iPxYpg9
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/565.png?53881" group-title="TR| SPOR KANALI VIP",TR VIP: 8kGo MAÇ SAATI (FEED)
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401300&extension=ts&play_token=j6YmRnc9H0
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/565.png?53881" group-title="TR| SPOR KANALI VIP",TR VIP: 8kGo MAÇ SAATI (FEED) 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401299&extension=ts&play_token=v1XmqWsqkc
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11230.jpg?42901" group-title="TR| SPOR KANALI VIP",TR VIP: NBA TV 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401275&extension=ts&play_token=8dxlB4C5pP
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2292.jpg?1484" group-title="TR| SPOR KANALI VIP",TR VIP: SPOR SMART 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401274&extension=ts&play_token=hmpGcRWZYl
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2292.jpg?55337" group-title="TR| SPOR KANALI VIP",TR VIP: SPOR SMART 2 
@@ -1080,8 +1072,6 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=281702&exten
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200355&extension=ts&play_token=C6JkUxCuRA
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6088.jpg?30833" group-title="TR| BELGESEL ",Love Nature  
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=736326&extension=ts&play_token=VKlYGH0kFo
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| REDBOX 24/7 ",007 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275556&extension=ts&play_token=AsvfA7NRVh
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| REDBOX 24/7 ",AKSIYON 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275555&extension=ts&play_token=BbF3r8bw7o
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| REDBOX 24/7 ",AKSIYON 2 
@@ -1092,8 +1082,6 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275553&exte
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275550&extension=ts&play_token=yPElqMB2sf
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| REDBOX 24/7 ",BILIMKURGU 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275549&extension=ts&play_token=sS6qnbf9WS
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| REDBOX 24/7 ",KOMEDI 90'LAR 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275546&extension=ts&play_token=ujH7Iw3UE8
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| REDBOX 24/7 ",MARVEL 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275545&extension=ts&play_token=qOEYLQZfmH
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| REDBOX 24/7 ",SINEMA TURK 
@@ -1104,8 +1092,6 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275541&exte
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275540&extension=ts&play_token=JWxABnpL0I
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| REDBOX 24/7 ",VIZYON 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275539&extension=ts&play_token=Ggsjm8WaZW
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| REDBOX 24/7 ",YESILCAM 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275538&extension=ts&play_token=mWD5CVqTPt
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/882.jpg?90952" group-title="TR| TURKISH  NA",ATV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557174&extension=ts&play_token=blg57PSz
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2318.jpg?44314" group-title="TR| TURKISH  NA",SHOW TV 
@@ -1150,8 +1136,6 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557151&exten
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557149&extension=ts&play_token=EPGaQxHWTv
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/915.png?42440" group-title="TR| TURKISH  NA",BRT 2 KKTC 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557148&extension=ts&play_token=nE0XeUqDS6
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/919.jpg?33187" group-title="TR| TURKISH  NA",BRT 3 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557147&extension=ts&play_token=YUDKQAMzFg
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/935.jpg?30397" group-title="TR| TURKISH  NA",SAT 7 TURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557146&extension=ts&play_token=xCssMYvgZm
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13961.jpg?36842" group-title="TR| HABER ",CAN ISMER TV 
