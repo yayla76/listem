@@ -1,8 +1,8 @@
- #EXTM3U
+  #EXTM3U
 #EXTINF:-1 tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="HABER",TRTHABER 
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/JqWCczW/cnnturk1.png"  group-title="HABER",CNNTURK 
-https://yayin2.canlitv.fun/live/cnnturk.stream/playlist.m3u8?hash=43f11f5077eb09c3f8e34d9897eba0ed
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?96749" group-title="HABER",CNNTURK 
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=282380&extension=ts&play_token=V7wkWi6wr0
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?20769" group-title="HABER",HABERGLOBAL 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200343&extension=ts&play_token=x7HMJ9x0
 #EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="HABER",TV100  
@@ -29,6 +29,8 @@ https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/krt%20(2).png" group-title=" HABER",KRT 
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:88:CC:0E&stream=197195&extension=ts&play_token=ALQMMnvJJp
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/872.jpg?56905" group-title="HABER",MEDYA HABER
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4525&extension=ts&play_token=a6DTcfeFlg
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/853.jpg?59571" group-title="ULUSAL KANALLAR",Ulusal Kanal
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8722&extension=ts&play_token=v8j15KCAAB
 #EXTINF:-1 tvg-logo="https://worldturktv.radyotelekom.com.tr:3971/live/worldturktvstreamlive.m3u8" group-title="HABER KANALLARI",WORLD TÜRK
@@ -41,8 +43,8 @@ http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/j9Pmc2qN/thhaber.jpg" group-title="HABER",TÜRK HABER 
 https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Akit_TV.png" group-title=" YEREL",AKIT TV
-https://yayin2.canlitv.fun/live/akittv.stream/playlist.m3u8?hash=43f11f5077eb09c3f8e34d9897eba0ed
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/951.jpg?7112" group-title="ULUSAL KANALLAR",Akit TV 
+http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3430&extension=ts&play_token=AXQWIh5hmm
 #EXTINF:-1 tvg-logo="https://i.ibb.co/tHfxLTn/rehbertv.png",REHBER TV 
 https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/GQdBjZfW/finansturk.png",FİNANS TÜRK 
@@ -739,8 +741,6 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8725&extensi
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8686&extension=ts&play_token=8qMkr5gsDg
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7841.jpg?82685" group-title="ULUSAL KANALLAR",TV 8 INT
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3366&extension=ts&play_token=Ej20in1NB7
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/951.jpg?7112" group-title="ULUSAL KANALLAR",Akit TV 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3430&extension=ts&play_token=AXQWIh5hmm
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/120/947.jpg?70667" group-title="ULUSAL KANALLAR",Kon TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3436&extension=ts&play_token=dR6Rw4i6rF
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/647.jpg?ver=27022" group-title="ULUSAL KANALLAR",LALEGUL
@@ -1019,8 +1019,6 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401286&exten
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401287&extension=ts&play_token=45pRhqOce5
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/540.png?79100" group-title="SPOR KANALIVIP",TR VIP: 8kGo 4 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401291&extension=ts&play_token=e8gXYv5lMU
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/542.png?91785" group-title="SPOR KANALIVIP",TR VIP: 8kGo 5 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=425474&extension=ts&play_token=I7GSgDAmlO
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11550.jpg?40616" group-title="SPOR KANALIVIP",TR VIP: 8kGo MAX 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401292&extension=ts&play_token=10bN5sEDQT
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11550.jpg?79087" group-title="SPOR KANALIVIP",TR VIP: 8kGo MAX 1 
@@ -1129,15 +1127,11 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557146&exten
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1379461&extension=ts&play_token=W4DoqSbAQz
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13960.jpg?11350" group-title="HABER",TV 52
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1379453&extension=ts&play_token=NHSvs1lDMb
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1871.jpg?25415" group-title="HABER",EKOTURK
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=239988&extension=ts&play_token=tS73FCFimH
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/872.jpg?56905" group-title="HABER",Medya Haber
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4525&extension=ts&play_token=a6DTcfeFlg
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/955.jpg?2432" group-title="HABER",HALKTV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3443&extension=ts&play_token=Q7vYgLT6SD
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/853.jpg?59571" group-title="ULUSAL KANALLAR",Ulusal Kanal
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8722&extension=ts&play_token=v8j15KCAAB
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1888.jpg?37212" group-title="ULUSAL KANALLAR",KRT TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1871.jpg?25415" group-title="HABER",EKOTURK
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557145&extension=ts&play_token=9O0nrdy2C4
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2371.png?40538" group-title="HABER",SOZCUTV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=475740&extension=ts&play_token=B5YhbAYy6D
@@ -1167,8 +1161,6 @@ http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8694&extensi
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557144&extension=ts&play_token=5NEWoykh0p
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/751.png?13852" group-title="HABER",CNNTURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8699&extension=ts&play_token=omy77HZ0Lu
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/751.png?23996" group-title="HABER",CNNTURK 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=282380&extension=ts&play_token=V7wkWi6wr0
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12043.png?61440" group-title="HABER", TRTHABER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3387&extension=ts&play_token=7Z1PDNCuUT
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12043.png?69095" group-title="ULUSAL KANALLAR", TRTHABER 
