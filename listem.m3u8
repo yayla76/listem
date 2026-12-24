@@ -1,297 +1,297 @@
  #EXTM3U
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="HABER",TRTHABER 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="Haber",TRTHABER 
 https://tv-trthaber.medya.trt.com.tr/
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?96749" group-title="HABER",CNNTURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?96749" group-title="Haber",CNNTURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=282380&extension=ts&play_token=V7wkWi6wr0
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?69687" group-title="HABER",HABERGLOBAL
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?69687" group-title="Haber",HABERGLOBAL
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=9100&extension=ts&play_token=A7PDhwRhoJ
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="HABER",TV100  
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Haber",TV100  
 https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/9c7MvWX/ntv.png" group-title="HABER",NTV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/9c7MvWX/ntv.png" group-title="Haber",NTV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8703&extension=ts&play_token=emfnpDztAU
-#EXTINF:-1 tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png" group-title="HABER",HABERTURK
+#EXTINF:-1 tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png" group-title="Haber",HABERTURK
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv.m3u8
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2371.png?40538" group-title="HABER",SOZCUTV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2371.png?40538" group-title="Haber",SOZCUTV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=475740&extension=ts&play_token=B5YhbAYy6D
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/891.jpg?43148" group-title="HABER",AHABER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/891.jpg?43148" group-title="Haber",AHABER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4540&extension=ts&play_token=0kq9pdSaGO
-#EXTINF:-1 tvg-logo="https://i.ibb.co/vJJzR8G/tgrthab22.png" group-title="HABER",TGRTHABER
+#EXTINF:-1 tvg-logo="https://i.ibb.co/vJJzR8G/tgrthab22.png" group-title="Haber",TGRTHABER
 https://canli.tgrthaber.com/tgrt.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/PhwYjQ7/24tv.png" group-title="HABER",24
+#EXTINF:-1 tvg-logo="https://i.ibb.co/PhwYjQ7/24tv.png" group-title="Haber",24
 https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live_480p1250000kbps/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ZXts607/ulketv.png" group-title="HABER",ÜLKE
+#EXTINF:-1 tvg-logo="https://i.ibb.co/ZXts607/ulketv.png" group-title="Haber",ÜLKE
 https://livetv.radyotvonline.net/kanal7live/ulketv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVH9CkFnhpgY3xOIfRY9jFvYDOzJ4ixGRt7TMvlhT-z-puVLRMABcYekCNX7E&s" group-title="HABER",Ilke TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQVH9CkFnhpgY3xOIfRY9jFvYDOzJ4ixGRt7TMvlhT-z-puVLRMABcYekCNX7E&s" group-title="Haber",Ilke TV
 https://stream.ilketv.com.tr/hls/ilkecanli.m3u8
-#EXTINF:-1 tvg-logo=" https://i.ibb.co/wrMn5rgQ/mktv.png" group-title="HABER",MK TV 
+#EXTINF:-1 tvg-logo=" https://i.ibb.co/wrMn5rgQ/mktv.png" group-title="Haber",MK TV 
 https://live.artidijitalmedya.com/artidijital_mavikaradeniz/mavikaradeniz/playlist.m3u8
-#EXTINF:-1 tvg-id="NULL" tvg-name="KOZA TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZBnPqD71xCspvg3GxcvChOsWG_HhsIS-WF244ino3BQ&s=10" group-title="HABER",KOZA
+#EXTINF:-1 tvg-id="NULL" tvg-name="KOZA TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTZBnPqD71xCspvg3GxcvChOsWG_HhsIS-WF244ino3BQ&s=10" group-title="Haber",KOZA
 https://live.artidijitalmedya.com/artidijital_kozatv/kozatv/chunks.m3u8
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/krt%20(2).png" group-title=" HABER",KRT 
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/krt%20(2).png" group-title="Haber",KRT 
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:88:CC:0E&stream=197195&extension=ts&play_token=ALQMMnvJJp
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/853.jpg?59571" group-title="HABER",Ulusal Kanal
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/853.jpg?59571" group-title="Haber",Ulusal Kanal
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8722&extension=ts&play_token=v8j15KCAAB
-#EXTINF:-1 tvg-logo="https://worldturktv.radyotelekom.com.tr:3971/live/worldturktvstreamlive.m3u8" group-title="HABER",WORLD TÜRK
+#EXTINF:-1 tvg-logo="https://worldturktv.radyotelekom.com.tr:3971/live/worldturktvstreamlive.m3u8" group-title="Haber",WORLD TÜRK
 https://worldturktv.radyotelekom.com.tr:3971/live/worldturktvstreamlive.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/F5FcvbZ/flash4ok.png" group-title="HABER",FLASH HABER 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/F5FcvbZ/flash4ok.png" group-title="Haber",FLASH HABER 
 https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0j6pWsPt/Liderhaber.png"group-title="HABER",LİDER HABER
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0j6pWsPt/Liderhaber.png"group-title="Haber",LİDER HABER
 http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0MHPk8y/benguturk.png" group-title="HABER",BENGÜ TÜRK
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0MHPk8y/benguturk.png" group-title="Haber",BENGÜ TÜRK
 https://tv.ensonhaber.com/benguturk/benguturk.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/j9Pmc2qN/thhaber.jpg" group-title="HABER",TÜRK HABER 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/j9Pmc2qN/thhaber.jpg" group-title="Haber",TÜRK HABER 
 https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/951.jpg?7112" group-title="HABER",Akit TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/951.jpg?7112" group-title="Haber",Akit TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3430&extension=ts&play_token=AXQWIh5hmm
-#EXTINF:-1 tvg-logo="https://i.ibb.co/tHfxLTn/rehbertv.png" group-title="HABER",REHBER TV 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tHfxLTn/rehbertv.png" group-title="Haber",REHBER TV 
 https://cdn4.yayin.com.tr/rehbertv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/BtYMK4q/halk21a.png"  group-title="BELGESEL",HALKTV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BtYMK4q/halk21a.png"  group-title="Belgesel",HALKTV
 https://halktv-live.daioncdn.net/halktv/halktv.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/GQdBjZfW/finansturk.png" group-title="HABER",FİNANS TÜRK 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/GQdBjZfW/finansturk.png" group-title="Haber",FİNANS TÜRK 
 https://yayin30.haber100.com/live/finansturk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/HXKrJRC/blght22.png" group-title="HABER",BLOOMBERG HT  
+#EXTINF:-1 tvg-logo="https://i.ibb.co/HXKrJRC/blght22.png" group-title="Haber",BLOOMBERG HT  
 https://tv.ensonhaber.com/bloomberght/bloomberght.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/kcpSwmK/cnbce.png" group-title="HABER",CNBC-E  
+#EXTINF:-1 tvg-logo="https://i.ibb.co/kcpSwmK/cnbce.png" group-title="Haber",CNBC-E  
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/9tj8ds7.png" group-title="NORWAY",NRK1 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/9tj8ds7.png" group-title="Norway",NRK1 
 http://185.19.191.171:8090/NRK1/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.google.com/" group-title="NORWAY",TV Ostfold
+#EXTINF:-1 tvg-logo="https://www.google.com/" group-title="Norway",TV Ostfold
 https://streamnorge.com:8088/hls/tvo.m3u8
-#EXTINF:-1,group-title="NORWAY",  Østfold
+#EXTINF:-1,group-title="Norway",  Østfold
 http://lyd.nrk.no/nrk_radio_p1_ostfold_mp3_h
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c1e060197fe600073c1ffb/colorLogoPNG.png" group-title="NORWAY",Luksusfellen
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c1e060197fe600073c1ffb/colorLogoPNG.png" group-title="Norway",Luksusfellen
 https://jmp2.uk/plu-61c1e060197fe600073c1ffb.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64eca23c9c1e390008524ae6/colorLogoPNG.png" group-title="NORWAY",Nordisk krim fra Viaplay
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/64eca23c9c1e390008524ae6/colorLogoPNG.png" group-title="Norway",Nordisk krim fra Viaplay
 https://jmp2.uk/plu-64eca23c9c1e390008524ae6.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" group-title="NORWAY",Pluto TV Juniorklubben 
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09a78bd194c0008decc28/colorLogoPNG_1748329348443.png" group-title="Norway",Pluto TV Juniorklubben 
 https://jmp2.uk/plu-61c1d459fbb4b50007d24647.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f508f68ddd60c57dc44766/colorLogoPNG_1748955225113.png" group-title="NORWAY",Klassiske tegnefilmer 
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f508f68ddd60c57dc44766/colorLogoPNG_1748955225113.png" group-title="Norway",Klassiske tegnefilmer 
 https://jmp2.uk/plu-67f508f68ddd60c57dc44766.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png" group-title="NORWAY",Ungdomsserier 
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/67f3fb1cdea1c5e0d588ac1b/colorLogoPNG_1748270797322.png" group-title="Norway",Ungdomsserier 
 https://jmp2.uk/plu-67f3fb7d07d2ba4121bd0c8b.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0b9aab7facb0007913908/colorLogoPNG.png" group-title="NORWAY",iCarly 
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0b9aab7facb0007913908/colorLogoPNG.png" group-title="Norway",iCarly 
 https://jmp2.uk/plu-61c1d9b31a9c310008f8ee57.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png" group-title="NORWAY",SvampeBob 
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09ac98a80a4000703f992/colorLogoPNG.png" group-title="Norway",SvampeBob 
 https://jmp2.uk/plu-61c1d59a244e500007581861.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0bbd95df1da0007bed5a0/colorLogoPNG.png" group-title="NORWAY",Totally Turtles 
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c0bbd95df1da0007bed5a0/colorLogoPNG.png" group-title="Norway",Totally Turtles 
 https://jmp2.uk/plu-61c1da718a80a4000704013e.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png" group-title="NORWAY",Film
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c09515fbb4b50007d221f5/colorLogoPNG.png" group-title="Norway",Film
 https://jmp2.uk/plu-61c1e1e55deef000075aed0c.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c1e3a679a4390007c78136/colorLogoPNG.png" group-title="NORWAY",Komedie
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c1e3a679a4390007c78136/colorLogoPNG.png" group-title="Norway",Komedie
 https://jmp2.uk/plu-61c1e3a679a4390007c78136.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c095861782bd000780e0ba/colorLogoPNG.png" group-title="NORWAY",Action 
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/61c095861782bd000780e0ba/colorLogoPNG.png" group-title="Norway",Action 
 https://jmp2.uk/plu-61c1e270489a9c000874d209.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png" group-title="NORWAY",Scorpion 
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/63a1caefc8d285000799e8af/colorLogoPNG.png" group-title="Norway",Scorpion 
 https://jmp2.uk/plu-63a1c959d9dd51000825d659.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/nCAt3QN.png" group-title="Auto",Canal Motor 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/nCAt3QN.png" group-title="Norway",Canal Motor 
 https://digicom.hls.iptvdc.com/canalmotor/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/nMfQW6F4/channels4-profile-removebg-preview.png" group-title="SPOR KANALLARI",BRiC-SATRANC TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/nMfQW6F4/channels4-profile-removebg-preview.png" group-title="Spor",BRiC-SATRANC TV
 http://139.162.182.79/live/test/index.m3u8
 #EXTINF:-1 tvg-logo="https://www.google.com/",English Club TV
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://ia.tmgrup.com.tr/4cd890/64/64/0/0/282/282?u=https://i.tmgrup.com.tr/rt/2023/05/08/1683542038615.png",Sağlıklı Günler TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/saglikli-gunler/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png" group-title="BELGESEL",GZT 
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ef/GZT_logo.svg/960px-GZT_logo.svg.png" group-title="Belgesel",GZT 
 https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/chunklist_w733566454.m3u8
-#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png" group-title="4K UHD 3840P",SOMINEATES
+#EXTINF:-1 tvg-logo="http://51.158.145.100/picons/logos/LOGOSNEW/4K.png"  group-title="Relax",SOMINEATES
 http://iptv.prosto.tv:7000/ch318/video.m3u8
-#EXTINF:-1 tvg-logo="https://png.pngtree.com/png-vector/20210730/ourmid/pngtree-time-to-relax-lettering-in-english-png-image_3752188.jpg" group-title="🩷◆  RELAX 🎶",DRON TV 5
+#EXTINF:-1 tvg-logo="https://png.pngtree.com/png-vector/20210730/ourmid/pngtree-time-to-relax-lettering-in-english-png-image_3752188.jpg"  group-title="Relax",DRON TV 5
 https://airvuz-dronetv-1-eu.xiaomi.wurl.tv:443/4300.m3u8
-#EXTINF:-1 tvg-id="Yaztv.ru" tvg-logo="" group-title="RAHATLA",SUMMER
+#EXTINF:-1 tvg-id="Yaztv.ru" tvg-logo=""  group-title="Relax",SUMMER
 https://playlist.fasttvcdn.com/pl/lr7kbpqgx18b3rh2kpbeog/Fire/playlist.m3u8
-#EXTINF:-1 tvg-id="Relaxontv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00307.jpg" group-title="RAHATLA",Relaxon
+#EXTINF:-1 tvg-id="Relaxontv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00307.jpg"  group-title="Relax",Relaxon
 http://iptv.prosto.tv:7000/ch317/video.m3u8
-#EXTINF:-1 tvg-id="Akvariumtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00348.png" group-title="RAHATLA",Akvarium
+#EXTINF:-1 tvg-id="Akvariumtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00348.png"  group-title="Relax",Akvarium
 http://iptv.prosto.tv:7000/ch325/video.m3u8
-#EXTINF:-1 tvg-logo = " ",YABAN TV
+#EXTINF:-1  group-title="Belgesel",YABAN TV
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197439&extension=ts&play_token=TfLVZnUFoE
-#EXTINF:-1,ÇİFTÇİ TV
+#EXTINF:-1  group-title="Belgesel",ÇİFTÇİ TV
 https://live.artidijitalmedya.com/artidijital_ciftcitv/ciftcitv/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuf0VbbCYUyd_hUcaxw_iOtp84-aGKdfkvog&s" group-title="ULUSAL",TRT 4K
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:88:CC:0E&stream=197438&extension=ts&play_token=zkjkoH1DCe
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/910.jpg?59877" group-title="BELGESEL",TRT BELGESEL
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/910.jpg?59877" group-title="Belgesel",TRT BELGESEL
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4532&extension=ts&play_token=2A8UTCxGNF
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/938.jpg?82535" group-title="BELGESEL",TGRT BELGESEL
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/938.jpg?82535" group-title="Belgesel",TGRT BELGESEL
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3426&extension=ts&play_token=cb3FecTwcN
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/735.jpg?24850" group-title="BELGESEL",NAT GEO WILD
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/735.jpg?24850" group-title="Belgesel",NAT GEO WILD
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200363&extension=ts&play_token=Wfutr37cHp
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/60.jpg?10428" group-title="BELGESEL",NAT GEO 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/60.jpg?10428" group-title="Belgesel",NAT GEO 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200362&extension=ts&play_token=zxuC3Z7UoC
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3982.png?97462" group-title="BELGESEL",BBC EARTH
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3982.png?97462" group-title="Belgesel",BBC EARTH
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200352&extension=ts&play_token=706rpGO6PS
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Love_Nature_TV.png" group-title="BELGESEL",LOVE NATURE
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Love_Nature_TV.png" group-title="Belgesel",LOVE NATURE
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197434&extension=ts&play_token=Ngkcs4n1xj
-#EXTINF:-1 tvg-logo="https://itv224234.tmp.tivibu.com.tr:6430/images/poster/20250801838478.png" group-title="BELGESEL",DISCOVERY CHANNEL 
+#EXTINF:-1 tvg-logo="https://itv224234.tmp.tivibu.com.tr:6430/images/poster/20250801838478.png" group-title="Belgesel",DISCOVERY CHANNEL 
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=197427&extension=ts&play_token=rXjLa9bDy7
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?90113" group-title="BELGESEL",HISTORY 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?90113" group-title="Belgesel",HISTORY 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=587194&extension=ts&play_token=e57YMrO07i
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6563.jpg?74585" group-title="BELGESEL",Dmax Turk 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6563.jpg?74585" group-title="Belgesel",Dmax Turk 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=19985&extension=ts&play_token=xH2xqrKm5r
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1439.jpg?34415" group-title="BELGESEL",VIASAT HISTORY
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1439.jpg?34415" group-title="Belgesel",VIASAT HISTORY
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200353&extension=ts&play_token=ak1RZqJyg0
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/604.png?63458" group-title="BELGESEL",TLC 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/604.png?63458" group-title="Belgesel",TLC 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=157588&extension=ts&play_token=K0dCHBJicQ
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/908.png?8337" group-title="SPOR KANALI",TRT SPOR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/908.png?8337" group-title="Spor",TRT SPOR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868613&extension=ts&play_token=aHM4mNxACi
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1366.png?ver=16866" group-title="SPOR KANALI",BeINSPORTS1
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1366.png?ver=16866" group-title="Spor",BeINSPORTS1
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401288&extension=ts&play_token=gnS8T8sMAp
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14210.png?90753" group-title="SPOR KANALI",HTSPOR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14210.png?90753" group-title="Spor",HTSPOR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868624&extension=ts&play_token=aiHgSTXtAE
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3768.png?39815" group-title="SPOR KANALI",A SPOR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3768.png?39815" group-title="Spor",A SPOR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401280&extension=ts&play_token=xHFk2kmVzz
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1934.png?34558" group-title="SPOR KANALI",EUROSPORT 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1934.png?34558" group-title="Spor",EUROSPORT 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868620&extension=ts&play_token=AD6IAdoDN0
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/627.jpg?80761" group-title="SPOR KANALI",EUROSPORT 2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/627.jpg?80761" group-title="Spor",EUROSPORT 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868619&extension=ts&play_token=iA5zMSbeFb
 #EXTINF:-1 tvg-logo="https://i.ibb.co/8g20RBH/ebatek.png",TRT EBA TV
 https://tv-e-okul01.medya.trt.com.tr/master.m3u8 
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/HnwxHD8Z/38369884-ico.png" group-title="ÇOCUK KANALLARI",TRT GENÇ
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/HnwxHD8Z/38369884-ico.png" group-title="Cocuk",TRT GENÇ
 https://tv-trtgenc.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/d6Zfm2P/trtmuzik21c.png",TRT MÜZİK
 https://tv-trtmuzik.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png",SLOW KARADENİZ TV
 https://yayin.slowkaradeniztv.com:3390/hybrid/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/3RMxtt8S/37958065-ico.png" group-title="YEREL KANALLAR",ÇAY TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3RMxtt8S/37958065-ico.png" group-title="Yerel",ÇAY TV
 https://edge1.socialsmart.tv/caytv/bant1/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/bNnv6d6Q/38883719-ico.png" group-title="MÜZİK KANALLARI",SUPER TV
 http://iptv.supertv.ro:8000/play/a001/index.m3u8
 #EXTINF:-1 tvg-logo="https://r.resimlink.com/aSpDT9u.png" group-title="MÜZİK KANALLARI",TELEVOLE TV
 https://host.onlineradyotv.net:8081/televolemagazin/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_145.png?v=4" group-title="YEREL KANALLAR",VRT
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_145.png?v=4" group-title="Yerel",VRT
 https://vrttv.ozelip.com:3278/hybrid/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png",EZGİ TV
 https://live.euromediacenter.com/ezgitv/index.m3u8 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/vRX0gJ/logo-removebg-preview.png" group-title="MÜZİK KANALLARI",EKİNTÜRK
 https://ekintv.net/hls/ekintv.m3u8
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/dosttv.png" group-title="DINI", DOST TV
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/dosttv.png"  group-title="Dini", DOST TV
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=210465&extension=ts&play_token=Wl1AzaWqzv
-#EXTINF:-1 tvg-logo="https://www.google.com/" group-title="DINI",VAV TV 
+#EXTINF:-1 tvg-logo="https://www.google.com/"  group-title="Dini",VAV TV 
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Dummy" tvg-logo="https://ia.tmgrup.com.tr/3a4876/64/64/0/0/336/336?u=https://i.tmgrup.com.tr/rt/2023/05/08/1683530744651.png" group-title="DINI",Asr-ı Saadet TV
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="https://ia.tmgrup.com.tr/3a4876/64/64/0/0/336/336?u=https://i.tmgrup.com.tr/rt/2023/05/08/1683530744651.png"  group-title="Dini",Asr-ı Saadet TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/asr-i-saadet-tv/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://anadoluefes.com.tr/Admin/images/ContentImage/eco-cevre-belgesel-y.jpg" group-title="DINI",VAV TV
+#EXTINF:-1 tvg-id="" tvg-logo="https://anadoluefes.com.tr/Admin/images/ContentImage/eco-cevre-belgesel-y.jpg"  group-title="Dini",VAV TV
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/belgesel-tv/playlist/0.m3u8
-#EXTINF:-1 tvg-id="Dummy" tvg-logo="https://i.tmgrup.com.tr/rt/2023/05/08/1683529892397.png" group-title="DINI",AŞR-I ŞERİF
+#EXTINF:-1 tvg-id="Dummy" tvg-logo="https://i.tmgrup.com.tr/rt/2023/05/08/1683529892397.png"  group-title="Dini",AŞR-I ŞERİF
 https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/asr-i-serif-tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/k9phm3v/diyanettv.png" group-title="DINI",DİYANET TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k9phm3v/diyanettv.png"  group-title="Dini",DİYANET TV
 https://eustr73.mediatriple.net/videoonlylive/mtikoimxnztxlive/broadcast_5e3bf95a47e07.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="DINI",İKRA TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png"  group-title="Dini",İKRA TV
 https://live.artidijitalmedya.com/artidijital_diyartv/diyartv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/k8L3Mq1/semerkandtv.png" group-title="DINI",SEMERKAND
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k8L3Mq1/semerkandtv.png"  group-title="Dini",SEMERKAND
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_58d915bd40efc.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/k8L3Mq1/semerkandtv.png" group-title="DINI",SEMERKAND WAY 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/k8L3Mq1/semerkandtv.png"  group-title="Dini",SEMERKAND WAY 
 https://b01c02nl.mediatriple.net/videoonlylive/mtisvwurbfcyslive/broadcast_6409fdaa68111.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/wrL2khn/lalegul.png" group-title="DINI",LALEGÜL TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/wrL2khn/lalegul.png"  group-title="Dini",LALEGÜL TV
 https://lbl.netmedya.net/hls/lalegultv.m3u8 
-#EXTINF:-1 tvg-id="BBCEarth.uk@US" tvg-logo="https://i.imgur.com/nGSsUd4.png" group-title="BELGESEL",BBC Earth 
+#EXTINF:-1 tvg-id="BBCEarth.uk@US" tvg-logo="https://i.imgur.com/nGSsUd4.png" group-title="Belgesel",BBC Earth 
 https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3400003IP_20251125T030751SQUARE.png" ,LoveNature
 https://bamus-lovenature-lg.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3400003IP_20251125T030751SQUARE.png" group-title="BELGESEL",Love Nature 4K
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBA3400003IP_20251125T030751SQUARE.png" group-title="Belgesel",Love Nature 4K
 https://jmp2.uk/stvp-USBA3400003IP
-#EXTINF:-1 group-title="BELGESEL",Nature Time
+#EXTINF:-1 group-title="Belgesel",Nature Time
 https://amg01576-amg01576c3-rakuten-gb-10666.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01576-blueantmediacanadafast-naturetimeemeaenglish-rakutengb/playlist.m3u8?ads_amagi_channel_id=1087&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakutentv.web&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=BELGESEL%2Canimals%2Chistory%2Coutdoors&ads_content_livestream=0&ads_device_lmt=0&ads_device_make=chrome&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_extra_eids=&ads_gam_correlator=283910008697892&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=ppid&ads_inv_partner_domain=rakuten.tv&ads_ip=185.164.139.44&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads_prodq=1&ads_rating=7&ads_rtv_content_id=7395&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=8a249612-57d4-4f61-9fd8-6f12efee3903&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
-#EXTINF:-1 tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" tvg-name="INWILD" group-title="BELGESEL",INWILD 
+#EXTINF:-1 tvg-logo="https://cdn.uc.assets.prezly.com/92770c71-9d6f-400f-8311-38e9cfec52c2/InWild_landscape-green.png" tvg-name="INWILD" group-title="Belgesel",INWILD 
 https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg00861-terninternation-inwild-samsunguk/playlist.m3u8
-#EXTINF:-1 group-title="BELGESEL",Terra Mater WILD
+#EXTINF:-1 group-title="Belgesel",Terra Mater WILD
 https://amg01775-amg01775c1-amgplt0165.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg01775-amg01775c1-amgplt0165/playlist.m3u8?ads_amagi_channel_id=1105&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakutentv.web&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=BELGESEL%2Canimals%2Coutdoors&ads_content_livestream=0&ads_device_lmt=0&ads_device_make=chrome&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_extra_eids=&ads_gam_correlator=283910008697892&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=ppid&ads_inv_partner_domain=rakuten.tv&ads_ip=185.164.139.44&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads_prodq=1&ads_rating=7&ads_rtv_content_id=7706&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=f9cb4d17-5327-4323-8f09-0124760e612c&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
-#EXTINF:-1 group-title="BELGESEL",Real Wild
+#EXTINF:-1 group-title="Belgesel",Real Wild
 https://lds-realwild-rakuten.amagi.tv/hls/amagi_hls_data_rakutenAA-realwild-rakuten/CDN/master.m3u8?ads_amagi_channel_id=728&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakutentv.web&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB1&ads_content_genre=animals%2Coutdoors&ads_content_livestream=0&ads_device_lmt=0&ads_device_make=chrome&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_extra_eids=&ads_gam_correlator=283910008697892&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=ppid&ads_inv_partner_domain=rakuten.tv&ads_ip=185.164.139.44&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads_prodq=1&ads_rating=0&ads_rtv_content_id=2914&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=a4fb8ae6-ac1b-4eb2-b4d5-f64048b487de&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3800007CR_20250121T101229SQUARE.png" group-title="BELGESEL",WildEarth
+#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US3800007CR_20250121T101229SQUARE.png" group-title="Belgesel",WildEarth
 https://jmp2.uk/stvp-US3800007CR
-#EXTINF:-1 tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="BELGESEL",Love the Planet 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/RBcD49X.png" group-title="Belgesel",Love the Planet 
 https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/BkUQhlSba5-iUYOunMFMCw9E1jd-WxAdyz_0LDvm4jbx_N-Owt2ey1eQmbwLJWOn-iLvt65HmbpVzCybZkSrhA=w480-h960-rw" group-title="BELGESEL",MagellanTV 
+#EXTINF:-1 tvg-logo="https://play-lh.googleusercontent.com/BkUQhlSba5-iUYOunMFMCw9E1jd-WxAdyz_0LDvm4jbx_N-Owt2ey1eQmbwLJWOn-iLvt65HmbpVzCybZkSrhA=w480-h960-rw" group-title="Belgesel",MagellanTV 
 https://s8host3.localnow.api.cms.amdvids.com/v1/manifest/c189661feba961c19bc5fb60b57879ee9b84548a/config10/fdc864bc-5776-4756-90d6-b0902043c249/0.m3u8
-#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" tvg-name="Bloomberg Originals" group-title="BELGESEL",Bloomberg Originals
+#EXTINF:-1 tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bloomberg_Originals.png" tvg-name="Bloomberg Originals" group-title="Belgesel",Bloomberg Originals
 https://e96a7526.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0Jsb29tYmVyZ09yaWdpbmFsc19ITFM/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/JHv0WxM.png" tvg-name="CGTN BELGESEL" group-title="BELGESEL",CGTN BELGESEL
+#EXTINF:-1 tvg-logo="https://i.imgur.com/JHv0WxM.png" tvg-name="CGTN BELGESEL" group-title="Belgesel",CGTN BELGESEL
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
-#EXTINF:-1 group-title="BELGESEL",Adventure Earth 
+#EXTINF:-1 group-title="Belgesel",Adventure Earth 
 https://autentic-adventure-earth-1-no.lg.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/pX4U9OG.png" tvg-name="DocuBox" group-title="BELGESEL",DocuBox
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pX4U9OG.png" tvg-name="DocuBox" group-title="Belgesel",DocuBox
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/wr2bLaA.png" tvg-name="Discovering China" group-title="BELGESEL",Discovering China 
+#EXTINF:-1 tvg-logo="https://i.imgur.com/wr2bLaA.png" tvg-name="Discovering China" group-title="Belgesel",Discovering China 
 https://amg01314-amg01314c8-distrotv-us-10218.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtndiscoveringchina-distrotvus/playlist.m3u
-#EXTINF:-1 tvg-id="Atlas.us@SD" tvg-logo="https://whiplash.cc/assets/img/channels/atlas.png" group-title="BELGESEL",Atlas 
+#EXTINF:-1 tvg-id="Atlas.us@SD" tvg-logo="https://whiplash.cc/assets/img/channels/atlas.png" group-title="Belgesel",Atlas 
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
-#EXTINF:-1 group-title="BELGESEL",Travelxp
+#EXTINF:-1 group-title="Belgesel",Travelxp
 https://27c980761ff9437d929e64647afe183a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_TravelXP/playlist.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=com.rakutentv.web&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_categories=IAB1&ads.content_genre=hobbies%2Coutdoors&ads.content_livestream=0&ads.device_lmt=0&ads.device_make=chrome&ads.device_model=GENERIC&ads.device_type=web&ads.device_year=1970&ads.env=prod&ads.extra_eids=&ads.gam_correlator=283910008697892&ads.gdpr_consent=&ads.ifa_type=ppid&ads.inv_partner_domain=rakuten.tv&ads.ip=185.164.139.44&ads.market=uk&ads.network_name=RakutenTV&ads.nonce=&ads.os_language=&ads.placement=1&ads.player_height=1080&ads.player_width=1920&ads.pod_type=playerpage_midroll&ads.ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads.prodq=1&ads.rating=0&ads.rtv_content_id=221&ads.rtv_content_language=en&ads.rtvid=271858&ads.streaming_id=31dc591f-1f13-4f7d-8c5b-599e520a59da&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&ads.wurl_channel_id=473
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6462190b7cb4b1000862dd60/colorLogoPNG.png" tvg-name="Pluto TV Alien Invasion" group-title="BELGESEL",Pluto TV Alien Invasion
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/6462190b7cb4b1000862dd60/colorLogoPNG.png" tvg-name="Pluto TV Alien Invasion" group-title="Belgesel",Pluto TV Alien Invasion
 https://jmp2.uk/plu-6462190b7cb4b1000862dd60.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/650999b86a841400083bd1ab/colorLogoPNG.png" tvg-name="Pluto TV Alien Invasion" group-title="BELGESEL",Pluto TV Alien Invasion
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/650999b86a841400083bd1ab/colorLogoPNG.png" tvg-name="Pluto TV Alien Invasion" group-title="Belgesel",Pluto TV Alien Invasion
 https://jmp2.uk/plu-650999b86a841400083bd1ab.m3u8
-#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png" tvg-name="Pluto TV Animals" group-title="BELGESEL",Pluto TV Animals
+#EXTINF:-1 tvg-logo="https://images.pluto.tv/channels/5d767ae7b456c8cf265ce922/colorLogoPNG.png" tvg-name="Pluto TV Animals" group-title="Belgesel",Pluto TV Animals
 https://jmp2.uk/plu-5ddf8ea0d000120009bcad83.m3u8
-#EXTINF:-1 tvg-name="TRT World" tvg-logo="https://i.imgur.com/JEA2xpv.png" tvg-id="TRTWorld.tr" group-title="HABER",TRT World
+#EXTINF:-1 tvg-name="TRT World" tvg-logo="https://i.imgur.com/JEA2xpv.png" tvg-id="TRTWorld.tr" group-title="Haber",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/HABER/A NEWS .png" group-title="HABER",A NEWS 
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/HABER/A NEWS .png" group-title="Haber",A NEWS 
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:88:CC:0E&stream=197271&extension=ts&play_token=Nx8VX4UaJj
-#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgASYpz7V6NIKM1OggKywL2HE_AIrOlbfbfQ4w9Ikd4Ksn_hrflP51xX8wZwExwJDKd4AUZRXpc4uVGykKTzotHaGdgBfFKGzdL8tS8oTDP8pV0EAcUM6gL1ck_jaoe5v1wSVH9xRKGQKDUGwjMrBhSA9saYSFId0M5gfAsXqchr-IFs9I/s1600/aj%20eng.webp" group-title="HABER",ALJAZEERA EN
+#EXTINF:-1 tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgASYpz7V6NIKM1OggKywL2HE_AIrOlbfbfQ4w9Ikd4Ksn_hrflP51xX8wZwExwJDKd4AUZRXpc4uVGykKTzotHaGdgBfFKGzdL8tS8oTDP8pV0EAcUM6gL1ck_jaoe5v1wSVH9xRKGQKDUGwjMrBhSA9saYSFId0M5gfAsXqchr-IFs9I/s1600/aj%20eng.webp" group-title="Haber",ALJAZEERA EN
 https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
-#EXTINF:-1 group-title="HABER",CNN  
+#EXTINF:-1 group-title="Haber",CNN  
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00405-rakutentv-cnnfastlg-rakuten-lgno/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://images.vizio.com/v4/btv/1/1661292200/1/267/150/0.jpg" group-title="HABER",BBC News
+#EXTINF:-1 tvg-logo="https://images.vizio.com/v4/btv/1/1661292200/1/267/150/0.jpg" group-title="Haber",BBC News
 https://b638a299.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/playlist.m3u8?ads.wurl_channel=1655&ads.wurl_name=BBCNews&ads.coppa=0&ads.psid=%7bADID%7d&ads.targetopt=%7bTARGETOPT%7d&ads.us_privacy=%7bUSPRIVACY%7d&ads.ifa_type=%7bIFATYPE%7d&ads.lmt=%7bLMT%7d&ads.app_bundle=%7bAPP_BUNDLE%7d&ads.app_name=%7bAPP_NAME%7d&ads.app_store_url=%7bAPP_STORE_URL%7d&ads.url=%7bDOMAIN%7d&ads.w=%7bWIDTH%7d&ads.h=%7bHEIGHT%7d&ads.device_make=%7bDEVICE_MAKE%7d&ads.vizdartoken=eyJhdWQiOiI5OCIsIndmcGNpZCI6NDE5MjUxMjY1NX0
-#EXTINF:-1 group-title="HABER",NewsWorld
+#EXTINF:-1 group-title="Haber",NewsWorld
 https://amg01076-lightning-amg01076c5-rakuten-us-1788.playouts.now.amagi.tv/playlist/amg01076-lightning-newsworld-rakutenus/playlist.m3u8?ads_amagi_channel_id=867&ads_amznbrmid=&ads_amznregion=&ads_amznslots=&ads_app_bundle=com.rakutentv.web&ads_app_store_url=rakuten.tv&ads_app_version=&ads_brand_name=&ads_content_categories=IAB12&ads_content_genre=news&ads_content_livestream=0&ads_device_lmt=0&ads_device_make=chrome&ads_device_model=GENERIC&ads_device_type=web&ads_device_year=1970&ads_env=prod&ads_extra_eids=&ads_gam_correlator=283910008697892&ads_gdpr_consent=&ads_google_ad_manager_nonce=&ads_ifa_type=ppid&ads_inv_partner_domain=rakuten.tv&ads_ip=185.164.139.44&ads_market=uk&ads_network_name=RakutenTV&ads_os_language=&ads_placement=1&ads_player_height=1080&ads_player_width=1920&ads_pod_type=playerpage_midroll&ads_ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads_prodq=1&ads_rating=0&ads_rtv_content_id=5635&ads_rtv_content_language=en&ads_rtvid=271858&ads_streaming_id=76db1986-0fb9-46cc-a1f8-c097c7806cf6&ads_tivo_devcountry=&ads_tivo_devmakedate=&ads_tivo_mvpd=&ads_tivo_platform=&ads_tivo_usid=&ads_tivo_uxloc=&ads_user_type=visitor
-#EXTINF:-1 group-title="HABER",Euronews LIVE
+#EXTINF:-1 group-title="Haber",Euronews LIVE
 https://euronews-live-eng-uk.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6503-restreaming/bitok/eyJzdGlkIjoiZGVlMzIyNzgtMTc5Yi00MmE2LTllMmQtNTllZDg3YTNmNjg2IiwibWt0IjoidWsiLCJjaCI6NjUwMywicHRmIjo1fQ%3D%3D/live/eds/euronews-en/26031/euronews-en.m3u8?ads.amznbrmid=&ads.amznregion=&ads.amznslots=&ads.app_bundle=com.rakutentv.web&ads.app_name=RakutenTV&ads.app_store_url=rakuten.tv&ads.app_version=&ads.brand_name=&ads.content_livestream=1&ads.content_url=rakuten.tv&ads.device_lmt=0&ads.device_make=chrome&ads.device_model=GENERIC&ads.device_year=1970&ads.did=e3dd2658-e93a-4cee-9d4b-27200826a904&ads.env=prod&ads.extra_eids=&ads.gam_correlator=283910008697892&ads.gdpr_consent=&ads.google_ad_manager_nonce=&ads.ifa_type=ppid&ads.inv_partner_domain=rakuten.tv&ads.ip=185.164.139.44&ads.market=uk&ads.network_name=RakutenTV&ads.os_language=&ads.placement=1&ads.platform=web&ads.player_height=1080&ads.player_width=1920&ads.pod_type=playerpage_midroll&ads.ppid=e3dd2658-e93a-4cee-9d4b-27200826a904&ads.prodq=1&ads.rating=12&ads.rtv_channel_id=6503&ads.rtv_channel_name=euronews-live-eng_uk&ads.rtv_content_id=6503&ads.rtv_content_language=en&ads.rtv_language=en&ads.rtvid=271858&ads.streaming_id=dee32278-179b-42a6-9e2d-59ed87a3f686&ads.tivo_devcountry=&ads.tivo_devmakedate=&ads.tivo_mvpd=&ads.tivo_platform=&ads.tivo_usid=&ads.tivo_uxloc=&ads.user_type=visitor&channel_id=6503&publishing_platform_id=5&tenant_identifier=rtv
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/500px-CNA_new_logo.svg.png" tvg-name="CNA Originals " group-title="BELGESEL,CNA Originals 
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/879.jpg?3221" group-title="ULUSAL KANALLAR",TRT 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/879.jpg?3221" group-title="Ulusal",TRT 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=281612&extension=ts&play_token=QgFr2IRdkO
-#EXTINF:-1 tvg-name="TRT 1" tvg-language="Turkish" tvg-country="TR" tvg-id="TRT_1" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/w750/h750/q100/10660277.png" group-title="ULUSAL KANALLAR",TRT 1
+#EXTINF:-1 tvg-name="TRT 1" tvg-language="Turkish" tvg-country="TR" tvg-id="TRT_1" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/w750/h750/q100/10660277.png" group-title="Ulusal",TRT 1
 https://tv-trt1.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-name="TRT 2" tvg-language="Turkish" tvg-country="TR" tvg-id="TRT_2" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/w750/h750/q100/7027954.png" group-title="ULUSAL KANALLAR",TRT 2
+#EXTINF:-1 tvg-name="TRT 2" tvg-language="Turkish" tvg-country="TR" tvg-id="TRT_2" tvg-logo="https://cdn-i.pr.trt.com.tr/trttv/w750/h750/q100/7027954.png" group-title="Ulusal",TRT 2
 https://tv-trt2.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/s9mVqWH/kanald.png" group-title="ULUSAL KANALLAR",KANAL D 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/s9mVqWH/kanald.png" group-title="Ulusal",KANAL D 
 https://demiroren.daioncdn.net/kanald/kanald.m3u8?app=da2109ea-5dfe-4107-89ab-23593336ed61 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/DYyDzGV/star22tv.png" group-title="ULUSAL KANALLAR",STAR
+#EXTINF:-1 tvg-logo="https://i.ibb.co/DYyDzGV/star22tv.png" group-title="Ulusal",STAR
 http://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/BrGNZJ4/showtv.png" group-title="ULUSAL KANALLAR",SHOW
+#EXTINF:-1 tvg-logo="https://i.ibb.co/BrGNZJ4/showtv.png" group-title="Ulusal",SHOW
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showtv/showtv.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/n1SCYqN/atv.png" group-title="ULUSAL KANALLAR",ATV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/n1SCYqN/atv.png" group-title="Ulusal",ATV
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_480p.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0DpKtzT/nowtvturk.png" group-title="ULUSAL KANALLAR",NOW  
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0DpKtzT/nowtvturk.png" group-title="Ulusal",NOW  
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/0tc3PYz/beyaz22b.png" group-title="ULUSAL KANALLAR",BEYAZ TV 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/0tc3PYz/beyaz22b.png" group-title="Ulusal",BEYAZ TV 
 https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8 
-#EXTINF:-1 tvg-logo=" "group-title="ULUSAL KANALLAR",EKOL TV 
+#EXTINF:-1 tvg-logo=" "group-title="Ulusal",EKOL TV 
 http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:88:CC:0E&stream=1257377&extension=ts&play_token=DA2nexCTPP
-#EXTINF:-1 tvg-logo="https://i.ibb.co/4Mhmggc/tele1.png" "group-title="ULUSAL KANALLAR",TELE 1 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/4Mhmggc/tele1.png" "group-title="Ulusal",TELE 1 
 https://tele1-live.ercdn.net/tele1/tele1.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/1Z22dCY/teve2.png" "group-title="ULUSAL KANALLAR" ,TEVE 2
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1Z22dCY/teve2.png" "group-title="Ulusal" ,TEVE 2
 http://live.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/pXncfpb/tv422.png" "group-title="ULUSAL KANALLAR",TV 4 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/pXncfpb/tv422.png" "group-title="Ulusal",TV 4 
 https://turkmedya-live.ercdn.net/tv4/tv4.m3u8
 #EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/tv5.png" group-title=" DINI",TV5
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=210462&extension=ts&play_token=KSZIvDyc2v
-#EXTINF:-1 tvg-logo="https://i.ibb.co/sRNHKjS/tivi622.png" "group-title="ULUSAL KANALLAR",TİVİ 6
+#EXTINF:-1 tvg-logo="https://i.ibb.co/sRNHKjS/tivi622.png" "group-title="Ulusal",TİVİ 6
 https://live.artidijitalmedya.com/artidijital_tivi6/tivi6/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/1s3fHfm/k7tr1.png" "group-title="ULUSAL KANALLAR",KANAL 7 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/1s3fHfm/k7tr1.png" "group-title="Ulusal",KANAL 7 
 https://kanal7-live.daioncdn.net/kanal7/kanal7.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/tXKXNDz/tv8.png" "group-title="ULUSAL KANALLAR",TV8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/tXKXNDz/tv8.png" "group-title="Ulusal",TV8
 https://tv8.daioncdn.net/tv8/tv8.m3u8?app=7ddc255a-ef47-4e81-ab14-c0e5f2949788
-#EXTINF:-1 tvg-logo="https://i.ibb.co/dgj3MTh/tv85.png" "group-title="ULUSAL KANALLAR",TV8 BUÇUK  
+#EXTINF:-1 tvg-logo="https://i.ibb.co/dgj3MTh/tv85.png" "group-title="Ulusal",TV8 BUÇUK  
 https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk.m3u8 
 #EXTINF:-1 tvg-logo="https://yt3.googleusercontent.com/fx9aQY5CVpcg93aND8iSspo1Lr9gC0zmyTRwIUyZcf61PJIe3s0WnKnraHQKpNmdr397aZwStw=s160-c-k-c0x00ffffff-no-rj" group-title="Sinema",TABİİTV TR
 https://ceokzokgtd.erbvr.com/tabiitv/tabiitv.m3u8
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/meltem.png" group-title="HABER", MELTEM TV
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/meltem.png" group-title="Haber", MELTEM TV
 http://me.mdmfista.com:80/play/live.php?mac=00:1A:79:F5:CE:D7&stream=210463&extension=ts&play_token=H63cTrLCxx
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="HABER",KANAL 34 İSTANBUL
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Haber",KANAL 34 İSTANBUL
 https://live.euromediacenter.com/kanal34/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/FVnG3Zr/360tv.png",360
 https://turkmedya-live.ercdn.net/tv360/tv360.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/qRsfyb2/tvmor.png",MOR TV
 https://live.euromediacenter.com/tvmor/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/2jPJ3d2z/16146-removebg-preview.png" group-title="ULUSAL KANALLAR",TYT TÜRK
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/2jPJ3d2z/16146-removebg-preview.png" group-title="Ulusal",TYT TÜRK
 https://tytturk-live.ercdn.net/tytturk/tytturk_1080p.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/PqQZynzK/38368227-ico.png"group-title="FILM",FLUX TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/PqQZynzK/38368227-ico.png"group-title="Film",FLUX TV
 https://a8.radyotelekom.com.tr:3232/stream/play.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/5jd1nmms/38876648-ico.png"group-title="FILM",TELEON
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/5jd1nmms/38876648-ico.png"group-title="Film",TELEON
 https://cdn-teleonchannels.yayin.com.tr/teleonchannels/teleonchannels/chunklist_w2028408927.m3u8
-#EXTINF:-1 tvg-logo="https://www.bikanal.com/frontend/img/logo.webp"group-title="FILM",Bİ KANAL
+#EXTINF:-1 tvg-logo="https://www.bikanal.com/frontend/img/logo.webp"group-title="Film",Bİ KANAL
 https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8
 #EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_10.png?v=7" group-title="13. |TR|🇹🇷 YEREL - BÖLGESEL",ANADOLU NET TV 
 https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/chunks.m3u8
@@ -299,97 +299,53 @@ https://live.artidijitalmedya.com/artidijital_anadolunet/anadolunet/chunks.m3u8
 https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/swtn1kV/trtturk.png",TRT TÜRK 
 https://tv-trtturk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="HABER",BRÜKSEL TÜRK 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Haber",BRÜKSEL TÜRK 
 https://live.euromediacenter.com/brukselturk/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="HABER",BALKAN TÜRK
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Haber",BALKAN TÜRK
 https://live.euromediacenter.com/balkanturktv/index.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/FHC6cd9Y/38057190-ico.png" group-title="HABER",MK TÜRK
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/FHC6cd9Y/38057190-ico.png" group-title="Haber",MK TÜRK
 https://live.euromediacenter.com/mkturk/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://r.resimlink.com/_HgfV.png" group-title="YEREL KANALLAR",TEK RUMELİ TV
+#EXTINF:-1 tvg-logo="https://r.resimlink.com/_HgfV.png" group-title="Yerel",TEK RUMELİ TV
 http://176.65.153.12:6005/play/a03f/index.m3u8
 #EXTINF:-1 tvg-logo="https://viyanatv.com/uploads/logo/viyanatvbu.png" group-title="AVRUPA KANALLARI",VİYANA TV
 http://nrttn172.kesintisizyayin.com:29010/nrttn/nrttn/playlist.m3u8?app=supersat_token_741852
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/Gh7K3V6p/In-Shot-20260309-112816201.png" group-title="AVRUPA KANALLARI",TÜRKMENSTAR TV
 https://live.euromediacenter.com/turkmenstartv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/7PKcxX8S/37877700-ico.png" group-title="KIBRIS KANALLARI",İMPACTS TV
-https://metroturk.castpin.com/hls/metroturk/1_2/index.m3u8
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13558.jpg?55752" group-title="KIBRIS KANALLARI",BRT 1 KKTC 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13558.jpg?55752" group-title="AVRUPA KANALLARI",BRT 1 KKTC 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3395&extension=ts&play_token=0CNcNXdEJl
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13558.jpg?55752" group-title="KIBRIS KANALLARI",BRT 2 KKTC 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13558.jpg?55752" group-title="AVRUPA KANALLARI",BRT 2 KKTC 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3396&extension=ts&play_token=uKodve0KWl
-#EXTINF:-1 tvg-logo="https://kibristv.com/foto/ktv.png" group-title="KIBRIS KANALLARI",KIBRIS TV
-https://play.kibristv.com/stream/hls/stream.m3u8
-#EXTINF:-1 tvg-logo="https://kibrisgenctvcom.teimg.com/kibrisgenctv-com/uploads/2023/11/logo-190x90-01.png" group-title="KIBRIS KANALLARI",KIBRIS GENÇ TV
-https://edge.kuzeykibrissmart.tv/kibrisgenctv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/dtBqKvxF/38361849-ico.png" group-title="KIBRIS KANALLARI",TV 2020
-https://edge.kuzeykibrissmart.tv/tv2020/bant1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/HspgzRkY/38346060-ico.png" group-title="KIBRIS KANALLARI",KANAL T
-https://edge.kuzeykibrissmart.tv/kanalt/bant1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/q7CVgdjw/38361822-ico.png" group-title="KIBRIS KANALLARI",ADA TV
-https://edge.kuzeykibrissmart.tv/adatv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/cLJwfwSZ/Xəzər-TV-(2023).png" group-title="AZERBAYCAN KANALLARI",XAZER TV
-https://xezerxeber.az/stream/main_stream.m3u8
-#EXTINF:-1 tvg-logo="https://atv.az/assets/images/logo_white.png" group-title="AZERBAYCAN KANALLARI",AZAD AZERBAYCAN TV
-https://lives.atv.az:5443/ATV_TV_STREAM/streams/atvcanli.m3u8
-#EXTINF:-1 tvg-logo="http://ginikoturkish.com/channels/logo/arb-tv.gif" channel-name="ARB TV" group-title="AZERBAYCAN KANALLARI",ARB TV
-https://square-leaf-d613.panorea1000.workers.dev/?xml=ch905
-#EXTINF:-1 tvg-logo="http://ginikoturkish.com/channels/logo/ictimai-tv.gif" channel-name="Ictimai TV" group-title="AZERBAYCAN KANALLARI",Ictimai TV
-https://square-leaf-d613.panorea1000.workers.dev/?xml=ch906
-#EXTINF:-1 tvg-logo="http://ginikoturkish.com/channels/logo/medeniyyet-tv.gif" channel-name="Medeniyyet TV" group-title="AZERBAYCAN KANALLARI",Medeniyyet TV
-https://square-leaf-d613.panorea1000.workers.dev/?xml=ch907
-#EXTINF:-1 tvg-logo="http://ginikoturkish.com/channels/logo/real-tv.png" channel-name="Real TV" group-title="AZERBAYCAN KANALLARI",Real TV
-https://square-leaf-d613.panorea1000.workers.dev/?xml=ch908
-#EXTINF:-1 tvg-logo="http://ginikoturkish.com/channels/logo/zexer-xeber.png" channel-name="Zexer Xeber" group-title="AZERBAYCAN KANALLARI",Zexer Xeber
-https://square-leaf-d613.panorea1000.workers.dev/?xml=ch909
-#EXTINF:-1 tvg-logo="http://ginikoturkish.com/channels/logo/kepez-tv.png" channel-name="Kepez TV" group-title="AZERBAYCAN KANALLARI",Kepez TV
-https://square-leaf-d613.panorea1000.workers.dev/?xml=ch911
-#EXTINF:-1 tvg-logo="http://ginikoturkish.com/channels/logo/space-tv.jpg" channel-name="Space TV" group-title="AZERBAYCAN KANALLARI",Space TV
-https://square-leaf-d613.panorea1000.workers.dev/?xml=ch912
-#EXTINF:-1 tvg-logo="http://ginikoturkish.com/channels/logo/start-tv.png" channel-name="Start TV" group-title="AZERBAYCAN KANALLARI",Start TV
-https://square-leaf-d613.panorea1000.workers.dev/?xml=ch913
-#EXTINF:-1 tvg-logo="https://www.google.com/",KANALAVRUPA
+#EXTINF:-1 tvg-logo="https://www.google.com/" group-title="AVRUPA KANALLARI",KANALAVRUPA
 https://cdn-kanalavrupa.yayin.com.tr/kanalavrupa/tracks-v2a1/playlist.m3u8
-#EXTINF:-1 ,SercemTV
+#EXTINF:-1 group-title="Yerel",SercemTV
 https://canli.sercemtv.com.tr/hls/0/stream.m3u8 
-#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Cem_TV_logo.png" group-title=" YEREL",CEM TV
+#EXTINF:-1 tvg-logo="http://picon.tivi-ott.net:25461/picon/TURKEY/Cem_TV_logo.png" group-title="Yerel",CEM TV
 http://canbroadcast.com:7000/canlican/tv.m3u8 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Cm1kp8f/sat7turk.png",SAT 7 TÜRK
-https://live.artidijitalmedya.com/artidijital_sat7turk/sat7turk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/KjLpH6t/luys.png",LUYS TV
-https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/1qFR0jX/Kanalhayat.png",KANAL HAYAT 
-https://livecdn.use1-0004.jwplive.com/live/sites/WpgVdplm/media/icNwL50b/live.isml/live.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/ChhQT8b/Abn.png",ABN TURKEY
-https://mediaserver.abnvideos.com/streams/turkish__discipleship.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/9grLJCS/fone22.png",FASHION ONE
-https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2ee6997cb_1/playlist.m3u8
-#EXTINF:0,KARDELEN TV
-https://edge1.socialsmart.tv/kardelentv/bant1/playlist.m3u8?WithCaption
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/63XJx09W/37659691-ico.png"group-title="FILM",SİRİUS TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/63XJx09W/37659691-ico.png"group-title="Film",SİRİUS TV
 https://raw.githubusercontent.com/Elvin4K/restream/refs/heads/pro4k/1siriustv.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/2qrg9QF/a2022.png",A2  
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8
-#EXTINF:-1,MOVİE SMART TÜRK
+#EXTINF:-1 group-title="Film",MOVİE SMART TÜRK
 http://c3921155.edmonst.net/iptv/AVNFCNQBEC9VQU/6811/index.m3u8
-#EXTINF:-1 tvg-logo="https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png"group-title="FILM",CİNE5 TV
+#EXTINF:-1 tvg-logo="https://www.cine5tv.com/wp-content/uploads/2025/10/cinelogo.png"group-title="Film",CİNE5 TV
 https://host.onlineradyotv.net:8081/cine5tv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/cCVQN9PB/38333581-ico.png"group-title="FILM",ŞABAN TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/cCVQN9PB/38333581-ico.png"group-title="Film",ŞABAN TV
 https://stream41.radyotelekom.com.tr/stream/m3u8/a94fc44623d98b825183db41afd87634/a94fc44623d98b825183db41afd87634.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/dV3mvSwf/38332657-ico.png"group-title="FILM",YANSIMA SİNEMA TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/dV3mvSwf/38332657-ico.png"group-title="Film",YANSIMA SİNEMA TV
 http://162.212.179.32/akamaissh101/ssh101/ysmtvmedya/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnfBM4Bb/38842185-ico.png"group-title="FILM",YANSIMA NOSTALJİ TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZnfBM4Bb/38842185-ico.png"group-title="Film",YANSIMA NOSTALJİ TV
 http://162.212.179.32/akamaissh101/ssh101/ymdanstv/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/bv1CKYm1/37586295-ico.png"group-title="FILM",SDM SİNEMA
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/bv1CKYm1/37586295-ico.png"group-title="Film",SDM SİNEMA
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="TR:Trt Spor" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/46319886-6c97-4640-8d63-8e4b11511c74.png" group-title="DeaTHLesS-TV",Trt Spor
+#EXTINF:-1 tvg-id="" tvg-name="TR:Trt Spor" tvg-logo="https://feo.kablowebtv.com/resize/168A635D265A4328C2883FB4CD8FF/0/0/Vod/HLS/46319886-6c97-4640-8d63-8e4b11511c74.png" group-title="Spor",Trt Spor
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=374967&extension=ts&play_token=nRtYTGfnn5
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZRkxjdns/ebqgat1642602905.png" group-title="SPOR KANALLARI",TRT SPOR YILDIZ
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZRkxjdns/ebqgat1642602905.png" group-title="Spor",TRT SPOR YILDIZ
 http://umperisn.mywire.org/index.php?id=2019&token=DeaTHLesS
-#EXTINF:-1 tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png" group-title="SPOR KANALLARI",HT SPOR 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/F0Tsz1v/htsportr.png" group-title="Spor",HT SPOR 
 https://ciner-live.ercdn.net/htspor/htspor.m3u8  
-#EXTINF:-1 tvg-logo="https://i.ibb.co/xSjB51j/aspor.png" group-title="SPOR KANALLARI",A SPOR 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/xSjB51j/aspor.png" group-title="Spor",A SPOR 
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8   
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Y4tR1tTm/Ekolsports.jpg" group-title="SPOR KANALLARI",EKOL SPORTS
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Y4tR1tTm/Ekolsports.jpg" group-title="Spor",EKOL SPORTS
 https://ekoltv-live.ercdn.net/ekolsport/ekolsport.m3u8  
 #EXTINF:-1 tvg-logo="https://i.ibb.co/0Yt6jbg/tjk.png",TJK TV 
 http://tjktv.ercdn.net/tjktv.m3u8 
@@ -401,161 +357,161 @@ https://meclistv-live.ercdn.net/meclistv/meclistv.m3u8
 https://603c568fccdf5.streamlock.net/live2/dhaweb2/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/kcpSwmK/cnbce.png",CNBC-E 
 https://hnpsechtsc.turknet.ercdn.net/xpnvudnlsv/cnbc-e/cnbc-e.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_130.png?v=5" group-title="YEREL KANALLAR",CANTEMPO TV İSTANBUL 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_130.png?v=5" group-title="Yerel",CANTEMPO TV İSTANBUL 
 https://live.artidijitalmedya.com/artidijital_tempotv/tempotv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/QMjTMJFP/channels4-profile-removebg-preview.png"group-title="YEREL KANALLAR",KANAL 12 ISTANBUL KUCUKCEKMECE
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/QMjTMJFP/channels4-profile-removebg-preview.png"group-title="Yerel",KANAL 12 ISTANBUL KUCUKCEKMECE
 https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/sxvdKC0y/37980733-ico.png" group-title="YEREL KANALLAR",KARADENİZ TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/sxvdKC0y/37980733-ico.png" group-title="Yerel",KARADENİZ TV
 https://panel.5gtvhosting.com:2020/hls/karadeniztv/karadeniztv.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",KTV KONYA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",KTV KONYA
 https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_163.png?v=3" group-title="YEREL KANALLAR",KONYA OLAY TV
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_163.png?v=3" group-title="Yerel",KONYA OLAY TV
 https://live.artidijitalmedya.com/artidijital_konyaolaytv/konyaolaytv/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",POSTA TV ALANYA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",POSTA TV ALANYA
 http://cdn-postatv.yayin.com.tr/postatv/postatv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",KENT TV BODRUM
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",KENT TV BODRUM
 https://edge1.socialsmart.tv/bodrumkenttv/bant1/chunks.m3u8 
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_7.png?v=11" group-title="YEREL KANALLAR",AKSU TV KAHRAMANMARAŞ
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_7.png?v=11" group-title="Yerel",AKSU TV KAHRAMANMARAŞ
 https://live.artidijitalmedya.com/artidijital_aksutv/aksutv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_49.png?v=5" group-title="YEREL KANALLAR",GRT GAZİANTEP TV
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_49.png?v=5" group-title="Yerel",GRT GAZİANTEP TV
 https://live.artidijitalmedya.com/artidijital_grt/grt/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_290.png?v=5" group-title="YEREL KANALLAR",K+ KAYSERİ
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_290.png?v=5" group-title="Yerel",K+ KAYSERİ
 https://live.artidijitalmedya.com/artidijital_kanalplus/kanalplus/mpeg/playlist.m3u8 
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_97.png?v=6" group-title="YEREL KANALLAR",LIFE TV KAYSERİ 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_97.png?v=6" group-title="Yerel",LIFE TV KAYSERİ 
 https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",KOCAELİ TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",KOCAELİ TV
 https://edge1.socialsmart.tv/kocaelitv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_136.png?v=34" group-title="YEREL KANALLAR",TON TV ÇANAKKALE 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_136.png?v=34" group-title="Yerel",TON TV ÇANAKKALE 
 https://live.artidijitalmedya.com/artidijital_tontv/tontv/playlist.m3u8 
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_13.png?v=8" group-title="YEREL KANALLAR",AS TV BURSA
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_13.png?v=8" group-title="Yerel",AS TV BURSA
 https://live.artidijitalmedya.com/artidijital_astv/astv/chunks.m3u8 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",BURSA ON6 TV 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",BURSA ON6 TV 
 https://live.euromediacenter.com/on6tvyayin/index.m3u8 
 #EXTINF:-1 tvg-id="" tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_109.png?v=3",OLAYTÜRK TV KAYSERI
 https://live.artidijitalmedya.com/artidijital_olayturk/olayturk/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/YSkK49X8/38425247-ico.png" group-title="YEREL KANALLAR",ON MEDYA BURSA
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/YSkK49X8/38425247-ico.png" group-title="Yerel",ON MEDYA BURSA
 https://yayin11.sunucuodasi.com/hls/mtv/live.m3u8
-#EXTINF:0 group-title="YEREL KANALLAR",TV DEN AYDIN
+#EXTINF:0 group-title="Yerel",TV DEN AYDIN
 http://canli.tvden.com.tr/hls/live.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_70.png?v=3" group-title="YEREL KANALLAR",KANAL 26 ESKİŞEHİR
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_70.png?v=3" group-title="Yerel",KANAL 26 ESKİŞEHİR
 https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",KANAL 32 ISPARTA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",KANAL 32 ISPARTA
 https://edge1.socialsmart.tv/kanal32/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",İZMİR TIME 35 TV 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",İZMİR TIME 35 TV 
 https://cdn-time35tv.yayin.com.tr/time35tv/time35tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_139.png?v=3" group-title="YEREL KANALLAR",TV 41 KOCAELİ
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_139.png?v=3" group-title="Yerel",TV 41 KOCAELİ
 https://live.artidijitalmedya.com/artidijital_tv41/tv41/chunks.m3u8 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",KANAL 53 RİZE 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",KANAL 53 RİZE 
 https://kanal53.ozelip.com:3448/hybrid/play.m3u8
-#EXTINF:0 group-title="YEREL KANALLAR",KANAL 58 SİVAS
+#EXTINF:0 group-title="Yerel",KANAL 58 SİVAS
 https://live.artidijitalmedya.com/artidijital_kanal58/kanal58/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="HABER",HABER61 TRABZON 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Haber",HABER61 TRABZON 
 https://cdn-haber61tv.yayin.com.tr/haber61tv/haber61tv/playlist.m3u8 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",TV 264 SAKARYA 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",TV 264 SAKARYA 
 http://mc1.mediatriple.net/videoonlylive/mtdxkkitgbrckilive/broadcast_5ee244263fd6d.smil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_40.png?v=3" group-title="YEREL KANALLAR",ER TV MALATYA
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_40.png?v=3" group-title="Yerel",ER TV MALATYA
 https://live.artidijitalmedya.com/artidijital_ertv_new/ertv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",ERZURUM TV 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",ERZURUM TV 
 https://win29.yayin.com.tr/erzurumwebtv/erzurumwebtv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_55.png?v=3" group-title="YEREL KANALLAR",HUNAT TV KAYSERİ 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_55.png?v=3" group-title="Yerel",HUNAT TV KAYSERİ 
 https://live.artidijitalmedya.com/artidijital_hunattv/hunattv/playlist.m3u8 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",TV 1 KAYSERİ
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",TV 1 KAYSERİ
 https://edge1.socialsmart.tv/tv1/bant1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_82.png?v=3" group-title="YEREL KANALLAR",KANAL FIRAT ELÂZIĞ 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_82.png?v=3" group-title="Yerel",KANAL FIRAT ELÂZIĞ 
 https://live.artidijitalmedya.com/artidijital_kanalfirat/kanalfirat/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_100.png?v=3" group-title="YEREL KANALLAR",MALATYA VUSLAT TV 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_100.png?v=3" group-title="Yerel",MALATYA VUSLAT TV 
 https://live.artidijitalmedya.com/artidijital_vuslattv/vuslattv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",ORDU BEL TV 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",ORDU BEL TV 
 https://cdn1-ordubeltv.yayin.com.tr/ordubeltv/ordubeltv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_145.png?v=4" group-title="YEREL KANALLAR",UR FANATİK TV
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_145.png?v=4" group-title="Yerel",UR FANATİK TV
 https://edge1.socialsmart.tv/urfanatiktv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/L5JV4tLf/37957976-ico.png" group-title="YEREL KANALLAR",ARAS TV KARS
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/L5JV4tLf/37957976-ico.png" group-title="Yerel",ARAS TV KARS
 http://1.rtmp.org/tv217/yayin.stream/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZK6FHQJ2/37969490-ico.png" group-title="YEREL KANALLAR",EDESSA TV SANLIURFA
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/ZK6FHQJ2/37969490-ico.png" group-title="Yerel",EDESSA TV SANLIURFA
 https://canli.edessatv.com/hls/0/stream.m3u8
-#EXTINF:-1 tvg-id="OncuTV.tr@SD" tvg-logo="https://i.imgur.com/TGPNYrD.jpg" group-title="YEREL KANALLAR",Öncü TV DÜZCE
+#EXTINF:-1 tvg-id="OncuTV.tr@SD" tvg-logo="https://i.imgur.com/TGPNYrD.jpg" group-title="Yerel",Öncü TV DÜZCE
 https://edge1.socialsmart.tv/oncurtv/bant1/playlist.m3u8
-#EXTINF:0 group-title="YEREL KANALLAR" ,DERIN TV KARABÜK
+#EXTINF:0 group-title="Yerel" ,DERIN TV KARABÜK
 https://cdn1-derintv.yayin.com.tr/derintv/derintv/chunklist_w1486394141_b1796000.m3u8
-#EXTINF:0 group-title="YEREL KANALLAR",METROPOL TV DENİZLİ
+#EXTINF:0 group-title="Yerel",METROPOL TV DENİZLİ
 https://edge1.socialsmart.tv/metropoltv/smil/metropoltv/bant1/chunks.m3u8?app=supersatforum
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",BİR TV İZMİR
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",BİR TV İZMİR
 https://edge1.socialsmart.tv/birtv/bant1/playlist.m3u8
-#EXTINF:-1tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_19.png?v=6" group-title="YEREL KANALLAR",BRTV KARABÜK 
+#EXTINF:-1tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_19.png?v=6" group-title="Yerel",BRTV KARABÜK 
 https://live.artidijitalmedya.com/artidijital_brtv/brtv/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",ALTAS TV ORDU 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",ALTAS TV ORDU 
 https://edge1.socialsmart.tv/altastv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_43.png?v=3" group-title="YEREL KANALLAR",ES TV ESKİŞEHİR
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_43.png?v=3" group-title="Yerel",ES TV ESKİŞEHİR
 https://live.artidijitalmedya.com/artidijital_estv/estv/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",GÜNEYDOĞU TV SANLIURFA
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",GÜNEYDOĞU TV SANLIURFA
 https://edge1.socialsmart.tv/gtv/bant1/playlist.m3u8 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",BURSA LINE TV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",BURSA LINE TV
 https://edge1.socialsmart.tv/linetv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",FRT FETHİYE 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",FRT FETHİYE 
 https://edge1.socialsmart.tv/frttv/bant1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",İÇEL TV MERSİN
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",İÇEL TV MERSİN
 https://edge1.socialsmart.tv/iceltv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_91.png?v=5" group-title="YEREL KANALLAR",KAY TV KAYSERİ 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_91.png?v=5" group-title="Yerel",KAY TV KAYSERİ 
 https://live.artidijitalmedya.com/artidijital_kaytv/kaytv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://www.tvbir.com.tr/images/genel/tv1-logo.fw.png?v=2024120611581120251125002117" group-title="YEREL KANALLAR",TV1
+#EXTINF:-1 tvg-logo="https://www.tvbir.com.tr/images/genel/tv1-logo.fw.png?v=2024120611581120251125002117" group-title="Yerel",TV1
 https://edge2.taksimbilisim.com/tv1/bant1/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_284.png?v=3" group-title="YEREL KANALLAR",TV3
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_284.png?v=3" group-title="Yerel",TV3
 https://live.artidijitalmedya.com/artidijital_tv3/tv3/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/tv-42-buyuk.png?rkt=DfS6Tgv6Hjr93k3" group-title="YEREL KANALLAR",TV42
+#EXTINF:-1 tvg-logo="https://www.digiturkburada.com.tr/kanal3/kanal-buyuk/tv-42-buyuk.png?rkt=DfS6Tgv6Hjr93k3" group-title="Yerel",TV42
 https://canliyayin.tv42.com.tr/memfs/0c8c4bc7-550a-4239-8e3d-6f4d768391bb_output_0.m3u8?session=9qQP4xEu4cX8TmF5CHuB8f
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/q7BTGC59/38652040-ico.png" group-title="YEREL KANALLAR",RUHA TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/q7BTGC59/38652040-ico.png" group-title="Yerel",RUHA TV
 https://ruhatv.radyotelekom.com.tr:3515/live/ruhatvlive.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/6ptJ9vty/images-removebg-preview-(6).png" group-title="YEREL KANALLAR",EDİRNE TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/6ptJ9vty/images-removebg-preview-(6).png" group-title="Yerel",EDİRNE TV
 https://yayin.edirnetv.com:8088/hls/etvcanliyayin.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/G3VFK8D5/In-Shot-20260616-202717464.png" group-title="YEREL KANALLAR",MEGA TV İSKENDERUN
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/G3VFK8D5/In-Shot-20260616-202717464.png" group-title="Yerel",MEGA TV İSKENDERUN
 http://145.239.37.125:20458/megatv/megatv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_73.png?v=6" group-title="YEREL KANALLAR",KANAL 3 AFYONKARAHİSAR 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_73.png?v=6" group-title="Yerel",KANAL 3 AFYONKARAHİSAR 
 https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/T2QwT834/38335749-ico.png" group-title="YEREL KANALLAR",CHANNEL 6 
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/T2QwT834/38335749-ico.png" group-title="Yerel",CHANNEL 6 
 https://cdn4.yayin.com.tr/channel6tv/index.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_61.png?v=3" group-title="YEREL KANALLAR",KANAL 15 BURDUR 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_61.png?v=3" group-title="Yerel",KANAL 15 BURDUR 
 https://live.artidijitalmedya.com/artidijital_kanal15/kanal15/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",KANAL 19 ÇORUM
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",KANAL 19 ÇORUM
 https://live.euromediacenter.com/kanal19/index.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_289.png?v=18" group-title="YEREL KANALLAR",ERCİYES TV KAYSERİ
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_289.png?v=18" group-title="Yerel",ERCİYES TV KAYSERİ
 https://live.artidijitalmedya.com/artidijital_erciyestv/erciyestv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_67.png?v=3" group-title="YEREL KANALLAR",KANAL 23 ELAZIĞ 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_67.png?v=3" group-title="Yerel",KANAL 23 ELAZIĞ 
 https://live.artidijitalmedya.com/artidijital_kanal23/kanal23/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_31.png?v=3" group-title="YEREL KANALLAR",DENİZ POSTASI TV 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_31.png?v=3" group-title="Yerel",DENİZ POSTASI TV 
 https://live.artidijitalmedya.com/artidijital_denizpostasi/denizpostasi/playlist.m3u8 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",KANAL 33 MERSİN 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",KANAL 33 MERSİN 
 https://edge1.socialsmart.tv/kanal33/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_46.png?v=3" group-title="YEREL KANALLAR",ETV KAYSERİ
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_46.png?v=3" group-title="Yerel",ETV KAYSERİ
 https://live.artidijitalmedya.com/artidijital_etv/etv/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/qqLyWr7x/In-Shot-20260506-194509477.png" group-title="YEREL KANALLAR",TOKAT TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/qqLyWr7x/In-Shot-20260506-194509477.png" group-title="Yerel",TOKAT TV
 https://cdn-tokattv.yayin.com.tr/tokattv/tokattv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",TV 52 ORDU
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",TV 52 ORDU
 https://edge1.socialsmart.tv/tv52/bant1/playlist.m3u8
-#EXTINF:-1 group-title="YEREL KANALLAR",VAN65 TV
+#EXTINF:-1 group-title="Yerel",VAN65 TV
 https://live.artidijitalmedya.com/artidijital_van65/van65/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",MUĞLA TÜRK TV 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",MUĞLA TÜRK TV 
 https://edge1.socialsmart.tv/muglaturk/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",KANAL URFA 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",KANAL URFA 
 https://edge1.socialsmart.tv/kanalurfa/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_88.png?v=3" group-title="YEREL KANALLAR",KANAL V ANTALYA
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_88.png?v=3" group-title="Yerel",KANAL V ANTALYA
 https://live.artidijitalmedya.com/artidijital_kanalv/kanalv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",KARABÜK DERİN TV 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",KARABÜK DERİN TV 
 https://cdn1-derintv.yayin.com.tr/derintv/derintv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",MANİSA ETV
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",MANİSA ETV
 https://edge1.socialsmart.tv/manisaetv/bant1/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_106.png?v=3" group-title="YEREL KANALLAR",MERCAN TV ADIYAMAN
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_106.png?v=3" group-title="Yerel",MERCAN TV ADIYAMAN
 https://live.artidijitalmedya.com/artidijital_mercantv/mercantv/chunks.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="YEREL KANALLAR",RİZE TÜRK TV 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/mHt7rQf/Tryerel.png" group-title="Yerel",RİZE TÜRK TV 
 https://yayin.rizeturk.com:3777/hybrid/play.m3u8 
-#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_124.png?v=5" group-title="YEREL KANALLAR",SUN RTV MERSİN 
+#EXTINF:-1 tvg-logo="https://asset.artidijitalmedya.com/image/400x400/channels/v1/tvos/logo_124.png?v=5" group-title="Yerel",SUN RTV MERSİN 
 https://live.artidijitalmedya.com/artidijital_sunrtv/sunrtv/chunks.m3u8 
-#EXTINF:-1 tvg-logo="https://i.ibb.co/YjkMYbF/trtcocuk21a.png" group-title="ÇOCUK KANALLARI" ,TRT ÇOCUK 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/YjkMYbF/trtcocuk21a.png" group-title="Cocuk" ,TRT ÇOCUK 
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/qDF8pHQ/tdcc.png" group-title="ÇOCUK KANALLARI",TRT DİYANET ÇOCUK
+#EXTINF:-1 tvg-logo="https://i.ibb.co/qDF8pHQ/tdcc.png" group-title="Cocuk",TRT DİYANET ÇOCUK
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/L8ftBdN/minikacocuk.png" group-title="ÇOCUK KANALLARI",MİNİKA ÇOCUK 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/L8ftBdN/minikacocuk.png" group-title="Cocuk",MİNİKA ÇOCUK 
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_480p.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/R2Zgy7F/minikago.png" group-title="ÇOCUK KANALLARI",MİNİKA GO
+#EXTINF:-1 tvg-logo="https://i.ibb.co/R2Zgy7F/minikago.png" group-title="Cocuk",MİNİKA GO
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_480p.m3u8 
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/nLYLWpNZ/38683545-ico.png" group-title="MÜZİK KANALLARI",YANSIMA MÜZİK TV
 http://162.212.179.32/akamaissh101/ssh101/ymmusictv/chunks.m3u8
@@ -563,7 +519,7 @@ http://162.212.179.32/akamaissh101/ssh101/ymmusictv/chunks.m3u8
 https://live.artidijitalmedya.com/artidijital_sutv/sutv/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/mgGcd6t5/37813414-ico.png" group-title="MÜZİK KANALLARI",TE TV
 https://host.onlineradyotv.net:8081/tetv/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-logo="https://i.postimg.cc/BQGd7t0z/38038943-ico.png" group-title="YEREL KANALLAR",NEF TV
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/BQGd7t0z/38038943-ico.png" group-title="Yerel",NEF TV
 https://ip44.radyotelekomtv.com:3628/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/fy5wBYzr/77c77219204661-562d67f45c148-removebg-preview.png" group-title="MÜZİK KANALLARI",KRAL TV
 http://dygvideo.dygdigital.com/live/hls/kralpop?m3u8
@@ -591,571 +547,541 @@ http://yayin.santraltr.com/hls/dost.m3u8
 https://yayin.santraltr.com/hls/vivatv.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/5N8dmPcy/932f0ae97477a98a8ecdf02b46893a44.png" group-title="MÜZİK KANALLARI",4TÜRK POP TV
 https://cdn-4turkpop.yayin.com.tr/4turkpop/4turkpop/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 1
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 1
 http://iptv.prosto.tv:7000/ch340/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 2
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 2
 http://iptv.prosto.tv:7000/ch345/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 3
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 3
 http://iptv.prosto.tv:7000/ch346/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 4
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 4
 http://iptv.prosto.tv:7000/ch341/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 5
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 5
 http://iptv.prosto.tv:7000/ch339/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 6
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 6
 http://iptv.prosto.tv:7000/ch350/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 7
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 7
 http://iptv.prosto.tv:7000/ch317/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 8
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 8
 http://iptv.prosto.tv:7000/ch318/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 9
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 9
 http://iptv.prosto.tv:7000/ch343/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 10
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 10
 https://iptv.prosto.tv/ch336/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 11
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 11
 http://iptv.prosto.tv:7000/ch303/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 12
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 12
 http://iptv.prosto.tv:7000/ch304/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 13
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 13
 http://iptv.prosto.tv:7000/ch328/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 14
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 14
 http://iptv.prosto.tv:7000/ch349/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 15
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 15
 http://iptv.prosto.tv:7000/ch331/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 16
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 16
 http://iptv.prosto.tv:7000/ch332/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 17
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 17
 http://iptv.prosto.tv:7000/ch335/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 18
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 18
 http://iptv.prosto.tv:7000/ch344/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 19
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 19
 http://iptv.prosto.tv:7000/ch338/video.m3u8
-#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png" group-title="RAHATLA",relax 20
+#EXTINF:-1 tvg-logo="https://i.hizliresim.com/i21k4te.png"  group-title="Relax",relax 20
 http://iptv.prosto.tv:7000/ch347/video.m3u8
-#EXTINF:-1 tvg-id="Pejzaztv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00522.jpg" group-title="RAHATLA",Relax
+#EXTINF:-1 tvg-id="Pejzaztv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00522.jpg"  group-title="Relax",Relax
 http://iptv.prosto.tv:7000/ch343/video.m3u8
-#EXTINF:-1 tvg-id="SpaceStreamtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00297.png" group-title="RAHATLA",Space Stream
+#EXTINF:-1 tvg-id="SpaceStreamtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00297.png"  group-title="Relax",Space Stream
 http://iptv.prosto.tv:7000/ch314/video.m3u8
-#EXTINF:-1 tvg-id="ProFakttv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00301.png" group-title="RAHATLA",Про Факт
+#EXTINF:-1 tvg-id="ProFakttv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00301.png"  group-title="Relax",Про Факт
 http://iptv.prosto.tv:7000/ch315/video.m3u8
-#EXTINF:-1 tvg-id="Zootv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00314.png" group-title="RAHATLA",Зоо
+#EXTINF:-1 tvg-id="Zootv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00314.png"  group-title="Relax",Зоо
 http://iptv.prosto.tv:7000/ch319/video.m3u8
-#EXTINF:-1 tvg-id="SvetVokrugtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00598.jpg" group-title="RAHATLA",Свет вокруг
+#EXTINF:-1 tvg-id="SvetVokrugtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00598.jpg"  group-title="Relax",Свет вокруг
 http://iptv.prosto.tv:7000/ch351/video.m3u8
-#EXTINF:-1 tvg-id="GornayaDolina.tv.ru" tvg-logo="http://img.prosto.tv/storage/channel/logo/ch00564.jpg" group-title="RAHATLA",Горная долина
+#EXTINF:-1 tvg-id="GornayaDolina.tv.ru" tvg-logo="http://img.prosto.tv/storage/channel/logo/ch00564.jpg"  group-title="Relax",Горная долина
 http://iptv.prosto.tv:7000/ch302/video.m3u8
-#EXTINF:-1 tvg-id="Terrasatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00509.jpg" group-title="RAHATLA",Терраса
+#EXTINF:-1 tvg-id="Terrasatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00509.jpg"  group-title="Relax",Терраса
 https://iptv.prosto.tv/ch336/video.m3u8
-#EXTINF:-1 tvg-id="ProstoUkrainatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00563.jpg" group-title="RAHATLA",Просто Украина
+#EXTINF:-1 tvg-id="ProstoUkrainatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00563.jpg"  group-title="Relax",Просто Украина
 http://iptv.prosto.tv:7000/ch303/video.m3u8
-#EXTINF:-1 tvg-id="Dozhditv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00562.jpg" group-title="RAHATLA",Дожди
+#EXTINF:-1 tvg-id="Dozhditv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00562.jpg"  group-title="Relax",Дожди
 http://iptv.prosto.tv:7000/ch304/video.m3u8
-#EXTINF:-1 tvg-id="PodvodnyjMirtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00561.jpg" group-title="RAHATLA",Подводный мир
+#EXTINF:-1 tvg-id="PodvodnyjMirtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00561.jpg"  group-title="Relax",Подводный мир
 http://iptv.prosto.tv:7000/ch305/video.m3u8
-#EXTINF:-1 tvg-id="AviaStreamtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00549.jpg" group-title="RAHATLA",Avia Stream
+#EXTINF:-1 tvg-id="AviaStreamtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00549.jpg"  group-title="Relax",Avia Stream
 http://iptv.prosto.tv:7000/ch306/video.m3u8
-#EXTINF:-1 tvg-id="Katastrofytv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00295.jpg" group-title="RAHATLA",Катастрофы
+#EXTINF:-1 tvg-id="Katastrofytv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00295.jpg"  group-title="Relax",Катастрофы
 http://iptv.prosto.tv:7000/ch312/video.m3u8
-#EXTINF:-1 tvg-id="EkoSistematv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00302.png" group-title="RAHATLA",ЭКО система
+#EXTINF:-1 tvg-id="EkoSistematv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00302.png"  group-title="Relax",ЭКО система
 http://iptv.prosto.tv:7000/ch316/video.m3u8
-#EXTINF:-1 tvg-id="StreamCitytv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00318.png" group-title="RAHATLA",Stream City
+#EXTINF:-1 tvg-id="StreamCitytv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00318.png"  group-title="Relax",Stream City
 http://iptv.prosto.tv:7000/ch321/video.m3u8
-#EXTINF:-1 tvg-id="KomnataRahatlatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00492.jpg" group-title="RAHATLA",Комната RAHATLA
+#EXTINF:-1 tvg-id="KomnataRahatlatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00492.jpg"  group-title="Relax",Комната RAHATLA
 http://iptv.prosto.tv:7000/ch328/video.m3u8
-#EXTINF:-1 tvg-id="Nochtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00555.jpg" group-title="RAHATLA",Ночь
+#EXTINF:-1 tvg-id="Nochtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00555.jpg"  group-title="Relax",Ночь
 http://iptv.prosto.tv:7000/ch349/video.m3u8
-#EXTINF:-1 tvg-id="Zimatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00491.jpg" group-title="RAHATLA",Зима
+#EXTINF:-1 tvg-id="Zimatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00491.jpg"  group-title="Relax",Зима
 https://iptv.prosto.tv/ch327/video.m3u8
-#EXTINF:-1 tvg-id="Vodopadtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00500.jpg" group-title="RAHATLA",Водопад
+#EXTINF:-1 tvg-id="Vodopadtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00500.jpg"  group-title="Relax",Водопад
 http://iptv.prosto.tv:7000/ch329/video.m3u8
-#EXTINF:-1 tvg-id="Lestv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00503.jpg" group-title="RAHATLA",Лес
+#EXTINF:-1 tvg-id="Lestv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00503.jpg"  group-title="Relax",Лес
 http://iptv.prosto.tv:7000/ch330/video.m3u8
-#EXTINF:-1 tvg-id="Ogonjtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00504.jpg" group-title="RAHATLA",Огонь
+#EXTINF:-1 tvg-id="Ogonjtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00504.jpg"  group-title="Relax",Огонь
 http://iptv.prosto.tv:7000/ch331/video.m3u8
-#EXTINF:-1 tvg-id="Plyazhtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00505.jpg" group-title="RAHATLA",Пляж
+#EXTINF:-1 tvg-id="Plyazhtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00505.jpg"  group-title="Relax",Пляж
 http://iptv.prosto.tv:7000/ch332/video.m3u8
-#EXTINF:-1 tvg-id="Tropikitv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00508.jpg" group-title="RAHATLA",Тропики
+#EXTINF:-1 tvg-id="Tropikitv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00508.jpg"  group-title="Relax",Тропики
 http://iptv.prosto.tv:7000/ch335/video.m3u8
-#EXTINF:-1 tvg-id="Gorytv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00514.jpg" group-title="RAHATLA",Горы
+#EXTINF:-1 tvg-id="Gorytv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00514.jpg"  group-title="Relax",Горы
 http://iptv.prosto.tv:7000/ch340/video.m3u8
-#EXTINF:-1 tvg-id="Rybahkatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00532.jpg" group-title="RAHATLA",Рыбалка
+#EXTINF:-1 tvg-id="Rybahkatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00532.jpg"  group-title="Relax",Рыбалка
 http://iptv.prosto.tv:7000/ch344/video.m3u8
-#EXTINF:-1 tvg-id="Rekatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00512.jpg" group-title="RAHATLA",Река
+#EXTINF:-1 tvg-id="Rekatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00512.jpg"  group-title="Relax",Река
 http://iptv.prosto.tv:7000/ch338/video.m3u8
-#EXTINF:-1 tvg-id="Dzhunglitv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00513.jpg" group-title="RAHATLA",Джунгли
+#EXTINF:-1 tvg-id="Dzhunglitv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00513.jpg"  group-title="Relax",Джунгли
 http://iptv.prosto.tv:7000/ch339/video.m3u8
-#EXTINF:-1 tvg-id="Ozerotv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00515.jpg" group-title="RAHATLA",Озеро
+#EXTINF:-1 tvg-id="Ozerotv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00515.jpg"  group-title="Relax",Озеро
 http://iptv.prosto.tv:7000/ch341/video.m3u8
-#EXTINF:-1 tvg-id="Sadtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00537.jpg" group-title="RAHATLA",Сад
+#EXTINF:-1 tvg-id="Sadtv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00537.jpg"  group-title="Relax",Сад
 http://iptv.prosto.tv:7000/ch347/video.m3u8
-#EXTINF:-1 tvg-id="Bassejntv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00533.jpg" group-title="RAHATLA",Бассейн
+#EXTINF:-1 tvg-id="Bassejntv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00533.jpg"  group-title="Relax",Бассейн
 http://iptv.prosto.tv:7000/ch345/video.m3u8
-#EXTINF:-1 tvg-id="Floratv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00536.jpg" group-title="RAHATLA",Флора
+#EXTINF:-1 tvg-id="Floratv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00536.jpg"  group-title="Relax",Флора
 http://iptv.prosto.tv:7000/ch346/video.m3u8
-#EXTINF:-1 tvg-id="ZheleznayaDorogatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00544.jpg" group-title="RAHATLA",Железная дорога
+#EXTINF:-1 tvg-id="ZheleznayaDorogatv.ru" tvg-logo="https://img.prosto.tv/storage/channel/logo/ch00544.jpg"  group-title="Relax",Железная дорога
 http://iptv.prosto.tv:7000/ch348/video.m3u8
-#EXTINF:-1 tvg-id="Parktv.ru" tvg-logo="" group-title="RAHATLA",Парк
+#EXTINF:-1 tvg-id="Parktv.ru" tvg-logo=""  group-title="Relax",Парк
 http://iptv.prosto.tv:7000/ch350/video.m3u8
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13558.jpg?16238" group-title="ULUSAL KANALLAR",TRT 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13558.jpg?16238" group-title="Ulusal",TRT 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4535&extension=ts&play_token=tFaKi0Ixvl
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/879.jpg?3221" group-title="ULUSAL KANALLAR",TRT 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/879.jpg?3221" group-title="Ulusal",TRT 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=281612&extension=ts&play_token=QgFr2IRdkO
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1985.jpg?9938" group-title="ULUSAL KANALLAR",ATV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1985.jpg?9938" group-title="Ulusal",ATV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=281613&extension=ts&play_token=rJnNcZQ5us
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/882.jpg?13545" group-title="ULUSAL KANALLAR",ATV Avrupa
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/882.jpg?13545" group-title="Ulusal",ATV Avrupa
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4539&extension=ts&play_token=YY8ZURaZZc
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/856.png?23326" group-title="ULUSAL KANALLAR",Star TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/856.png?23326" group-title="Ulusal",Star TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8705&extension=ts&play_token=1uF6tVN7Tc
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3308.jpg?36121" group-title="ULUSAL KANALLAR",Euro Star
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3308.jpg?36121" group-title="Ulusal",Euro Star
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3384&extension=ts&play_token=LljjWZlbNO
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2318.jpg?63125" group-title="ULUSAL KANALLAR",Show TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2318.jpg?63125" group-title="Ulusal",Show TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8690&extension=ts&play_token=PFQJOvX6sY
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/833.jpg?25530" group-title="ULUSAL KANALLAR",Kanal D 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/833.jpg?25530" group-title="Ulusal",Kanal D 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=282273&extension=ts&play_token=qYa508Vv6s
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/893.jpg?49484" group-title="ULUSAL KANALLAR",Euro D
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/893.jpg?49484" group-title="Ulusal",Euro D
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3368&extension=ts&play_token=TPclDAhA7y
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14861.png?82039" group-title="ULUSAL KANALLAR",NOW 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14861.png?82039" group-title="Ulusal",NOW 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=282383&extension=ts&play_token=EC8GRWBgta
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/894.jpg?67813" group-title="ULUSAL KANALLAR",Kanal 7 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/894.jpg?67813" group-title="Ulusal",Kanal 7 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=282384&extension=ts&play_token=OtoW8WIXRS
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7841.jpg?95322" group-title="ULUSAL KANALLAR",TV8 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7841.jpg?95322" group-title="Ulusal",TV8 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=942083&extension=ts&play_token=rboshaOeap
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/894.jpg?99289" group-title="ULUSAL KANALLAR",Kanal 7 Avrupa 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/894.jpg?99289" group-title="Ulusal",Kanal 7 Avrupa 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4536&extension=ts&play_token=djByPgSHv0
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/954.jpg?25396" group-title="ULUSAL KANALLAR",BEYAZ TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/954.jpg?25396" group-title="Ulusal",BEYAZ TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3442&extension=ts&play_token=bKEa0qMQQi
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/889.jpg?75980" group-title="ULUSAL KANALLAR",Teve 2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/889.jpg?75980" group-title="Ulusal",Teve 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=19981&extension=ts&play_token=zn22rRqzGn
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/835.jpg?51463" group-title="ULUSAL KANALLAR",ShowMax
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/835.jpg?51463" group-title="Ulusal",ShowMax
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8708&extension=ts&play_token=CVCuXp9EPf
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/858.jpg?3216" group-title="ULUSAL KANALLAR",A2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/858.jpg?3216" group-title="Ulusal",A2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8725&extension=ts&play_token=ZApvf9EI2U
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/859.jpg?68542" group-title="ULUSAL KANALLAR",TV8.5 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/859.jpg?68542" group-title="Ulusal",TV8.5 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8686&extension=ts&play_token=8qMkr5gsDg
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7841.jpg?82685" group-title="ULUSAL KANALLAR",TV 8 INT
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7841.jpg?82685" group-title="Ulusal",TV 8 INT
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3366&extension=ts&play_token=Ej20in1NB7
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/120/947.jpg?70667" group-title="ULUSAL KANALLAR",Kon TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/120/947.jpg?70667" group-title="Ulusal",Kon TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3436&extension=ts&play_token=dR6Rw4i6rF
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/647.jpg?ver=27022" group-title="ULUSAL KANALLAR",LALEGUL
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/647.jpg?ver=27022" group-title="Ulusal",LALEGUL
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200365&extension=ts&play_token=Dwx4y61XWZ
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?18357" group-title="ULUSAL KANALLAR",TRTWORLD
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?18357" group-title="Ulusal",TRTWORLD
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3365&extension=ts&play_token=HT0eR8rg3O
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/950.jpg?41364" group-title="ULUSAL KANALLAR",BENGUTURK
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/950.jpg?41364" group-title="Ulusal",BENGUTURK
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3435&extension=ts&play_token=6ExdErxyOo
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/943.jpg?71246" group-title="ULUSAL KANALLAR",Kanal 33
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/943.jpg?71246" group-title="Ulusal",Kanal 33
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8731&extension=ts&play_token=8SyafS1eQz
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/952.jpg?10631" group-title="ULUSAL KANALLAR",Kanal B
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/952.jpg?10631" group-title="Ulusal",Kanal B
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3440&extension=ts&play_token=hLvB3uOwrr
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10563.jpg?31965" group-title="ULUSAL KANALLAR",Kanal V
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10563.jpg?31965" group-title="Ulusal",Kanal V
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3427&extension=ts&play_token=reGB6pPAD9
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/862.jpg?49621" group-title="ULUSAL KANALLAR",ULKE TV
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/862.jpg?49621" group-title="Ulusal",ULKE TV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8713&extension=ts&play_token=OlCmx0mu1b
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/932.jpg?35002" group-title="ULUSAL KANALLAR",Mavi Karadeniz
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/932.jpg?35002" group-title="Ulusal",Mavi Karadeniz
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3416&extension=ts&play_token=167n8NLcxG
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3131.jpg?53620" group-title="ULUSAL KANALLAR",RTV Kanal 23
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3131.jpg?53620" group-title="Ulusal",RTV Kanal 23
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3415&extension=ts&play_token=zDWCWbIXl4
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11516.jpg?22338" group-title="ULUSAL KANALLAR",TRT Diyanet TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11516.jpg?22338" group-title="Ulusal",TRT Diyanet TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=301132&extension=ts&play_token=Ahn33O51tt
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/918.png?82308" group-title="ULUSAL KANALLAR",TRT Turk 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/918.png?82308" group-title="Ulusal",TRT Turk 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4533&extension=ts&play_token=GvjLSwCa2A
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/486.png?14146" group-title="ULUSAL KANALLAR",TRT World 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/486.png?14146" group-title="Ulusal",TRT World 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4529&extension=ts&play_token=iRpmVyTZuJ
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/938.jpg?82535" group-title="ULUSAL KANALLAR",TGRT BELGESEL
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/938.jpg?82535" group-title="Ulusal",TGRT BELGESEL
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3426&extension=ts&play_token=cb3FecTwcN
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/865.jpg?41543" group-title="ULUSAL KANALLAR",360 TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/865.jpg?41543" group-title="Ulusal",360 TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8687&extension=ts&play_token=joYwirljIy
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/978.jpg?ver=37556" group-title="ULUSAL KANALLAR",Al Turkmenia TV
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/978.jpg?ver=37556" group-title="Ulusal",Al Turkmenia TV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=764644&extension=ts&play_token=P36UbWF1zL
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1348.jpg?ver=75779" group-title="ULUSAL KANALLAR",TURKMENELI TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1348.jpg?ver=75779" group-title="Ulusal",TURKMENELI TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=764643&extension=ts&play_token=mKXZ1TGSBD
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/837.jpg?44592" group-title="ULUSAL KANALLAR",Blommberg HT 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/837.jpg?44592" group-title="Ulusal",Blommberg HT 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=281791&extension=ts&play_token=JfpO7oExJz
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/935.jpg?59752" group-title="ULUSAL KANALLAR",Sat 7 Turk
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/935.jpg?59752" group-title="Ulusal",Sat 7 Turk
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3422&extension=ts&play_token=uJF7TLPvOK
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/948.jpg?54547" group-title="ULUSAL KANALLAR",HaberTurk
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/948.jpg?54547" group-title="Ulusal",HaberTurk
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=301473&extension=ts&play_token=h32WK7cilt
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/933.jpg?85006" group-title="ULUSAL KANALLAR",TV 41
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/933.jpg?85006" group-title="Ulusal",TV 41
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3419&extension=ts&play_token=JqPPyuMTxR
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/892.jpg?19847" group-title="ULUSAL KANALLAR",TV DEN 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/892.jpg?19847" group-title="Ulusal",TV DEN 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3413&extension=ts&play_token=8CWcY1STIx
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7813.jpg?19716" group-title="ULUSAL KANALLAR",TV Kayseri
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7813.jpg?19716" group-title="Ulusal",TV Kayseri
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3434&extension=ts&play_token=w3Su6hydPL
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/674.jpg?42837" group-title="ULUSAL KANALLAR",TV4 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/674.jpg?42837" group-title="Ulusal",TV4 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8684&extension=ts&play_token=y8f1METkWh
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/907.jpg?80111" group-title="ULUSAL KANALLAR",TRT EBA TV ORTAOKUL
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/907.jpg?80111" group-title="Ulusal",TRT EBA TV ORTAOKUL
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=110719&extension=ts&play_token=Y0MIJXElbO
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/909.png?36096" group-title="ULUSAL KANALLAR",TRT AVAZ TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/909.png?36096" group-title="Ulusal",TRT AVAZ TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=652778&extension=ts&play_token=2cjeocipeI
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1875.jpg?30472" group-title="ULUSAL KANALLAR",Ekinturk TV
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1875.jpg?30472" group-title="Ulusal",Ekinturk TV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=590911&extension=ts&play_token=Bur23VzkTw
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7698.jpg?3997" group-title="ULUSAL KANALLAR",Dost TV
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7698.jpg?3997" group-title="Ulusal",Dost TV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=595832&extension=ts&play_token=inXAKoB9w8
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/873.jpg?73229" group-title="ÇOCUK KANALLARI",TRT Çocuk 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/873.jpg?73229" group-title="Cocuk",TRT Çocuk 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4530&extension=ts&play_token=YoB52bbVbY
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10950.png?1324" group-title="ÇOCUK KANALLARI",TRT Diyanet Cocuk 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10950.png?1324" group-title="Cocuk",TRT Diyanet Cocuk 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=763666&extension=ts&play_token=n8thz7huvv
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3913.jpg?35917" group-title="ÇOCUK KANALLARI",Minika Cocuk
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3913.jpg?35917" group-title="Cocuk",Minika Cocuk
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8697&extension=ts&play_token=45RM2xeW7P
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/752.png?84256" group-title="ÇOCUK KANALLARI",Carton Network
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/752.png?84256" group-title="Cocuk",Carton Network
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8695&extension=ts&play_token=TpaXpMyhhV
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3803.jpg?62852" group-title="ÇOCUK KANALLARI",Minika Go
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3803.jpg?62852" group-title="Cocuk",Minika Go
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8698&extension=ts&play_token=d6gGzsb2N8
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/748.png?ver=3061" group-title="ÇOCUK KANALLARI",Disney Junior 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/748.png?ver=3061" group-title="Cocuk",Disney Junior 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200300&extension=ts&play_token=8cv2bWXVaY
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="ÇOCUK KANALLARI",8kGo OD 1 ÇOCUKLAR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Cocuk",8kGo OD 1 ÇOCUKLAR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373651&extension=ts&play_token=Rz35dI5Z6f
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="ÇOCUK KANALLARI",8kGo OD 2 ÇOCUKLAR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Cocuk",8kGo OD 2 ÇOCUKLAR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373650&extension=ts&play_token=vqYwZGqjd6
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="ÇOCUK KANALLARI",8kGo OD 3 ÇOCUKLAR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Cocuk",8kGo OD 3 ÇOCUKLAR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373649&extension=ts&play_token=8kNVlaJJ1E
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="ÇOCUK KANALLARI",8kGo OD 4 ÇOCUKLAR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Cocuk",8kGo OD 4 ÇOCUKLAR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373648&extension=ts&play_token=rjlkFI4dC6
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="ÇOCUK KANALLARI",8kGo OD 5 ÇOCUKLAR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Cocuk",8kGo OD 5 ÇOCUKLAR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373647&extension=ts&play_token=BWARlOQ8PE
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="ÇOCUK KANALLARI",8kGo OD 6 ÇOCUKLAR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Cocuk",8kGo OD 6 ÇOCUKLAR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373646&extension=ts&play_token=TGTz0mauGP
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="ÇOCUK KANALLARI",8kGo OD 7 ÇOCUKLAR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Cocuk",8kGo OD 7 ÇOCUKLAR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373645&extension=ts&play_token=F0mEpj36ZZ
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="ÇOCUK KANALLARI",8kGo OD 8 ÇOCUKLAR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Cocuk",8kGo OD 8 ÇOCUKLAR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373644&extension=ts&play_token=Y5pRcA5uZ7
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="ÇOCUK KANALLARI",8kGo OD 9 ÇOCUKLAR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Cocuk",8kGo OD 9 ÇOCUKLAR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373643&extension=ts&play_token=AZEiuRpARs
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="ÇOCUK KANALLARI",8kGo OD 10 ÇOCUKLAR 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Cocuk",8kGo OD 10 ÇOCUKLAR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373642&extension=ts&play_token=RzcWO9SHmY
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12782.png?95032" group-title="FILM",DiZi PREMIUM
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12782.png?95032" group-title="Film",DiZi PREMIUM
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200368&extension=ts&play_token=x5FgNImwLB
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11514.jpg?ver=53367" group-title="FILM",8kGo BOX OFFICE 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11514.jpg?ver=53367" group-title="Film",8kGo BOX OFFICE 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200328&extension=ts&play_token=BrLsfn7edG
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11511.jpg?ver=3132" group-title="FILM",8kGo BOX OFFICE 2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11511.jpg?ver=3132" group-title="Film",8kGo BOX OFFICE 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200327&extension=ts&play_token=7NfjKaVzJx
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11524.png?9767" group-title="FILM",8kGo BOX OFFICE 3 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11524.png?9767" group-title="Film",8kGo BOX OFFICE 3 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200326&extension=ts&play_token=Uqdsx1wjVN
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11513.jpg?36305" group-title="FILM",8kGo MOVIES ACTION 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11513.jpg?36305" group-title="Film",8kGo MOVIES ACTION 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200306&extension=ts&play_token=tNniMHzqAl
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11504.jpg?ver=81173" group-title="FILM",8kGo MOVIES STARS 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11504.jpg?ver=81173" group-title="Film",8kGo MOVIES STARS 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200304&extension=ts&play_token=aSHGFRVbqo
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11518.jpg?41841" group-title="FILM",8kGo MOVIES TURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11518.jpg?41841" group-title="Film",8kGo MOVIES TURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200303&extension=ts&play_token=yvQajnFcTN
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11503.jpg?15428" group-title="FILM",8kGo MOVIES FAMILY 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11503.jpg?15428" group-title="Film",8kGo MOVIES FAMILY 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200305&extension=ts&play_token=0ZV1YLDzmo
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11503.jpg?ver=1598" group-title="FILM",8kGo MOVIES FAMILY 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11503.jpg?ver=1598" group-title="Film",8kGo MOVIES FAMILY 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=409739&extension=ts&play_token=UkaLQWRgxR
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11507.png?4130" group-title="FILM",8kGo MOVIES PRMIERE 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11507.png?4130" group-title="Film",8kGo MOVIES PRMIERE 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=409741&extension=ts&play_token=CHmpUOvBXm
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11507.png?4130" group-title="FILM",8kGo MOVIES PREMIERE 2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11507.png?4130" group-title="Film",8kGo MOVIES PREMIERE 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=409740&extension=ts&play_token=1Ticmd88Ov
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11509.jpg?2003" group-title="FILM",8kGo SERIES COMEDY 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11509.jpg?2003" group-title="Film",8kGo SERIES COMEDY 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200309&extension=ts&play_token=Yrop7xILgG
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11499.jpg?75263" group-title="FILM",8kGo SERIES VICE 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11499.jpg?75263" group-title="Film",8kGo SERIES VICE 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200307&extension=ts&play_token=3a31GeDTv2
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13617.png?71867" group-title="FILM",8kGo SERIES SCI-FI 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13617.png?71867" group-title="Film",8kGo SERIES SCI-FI 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=409743&extension=ts&play_token=AeQoZ4gNgo
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11531.png?82251" group-title="FILM",SINEMA TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11531.png?82251" group-title="Film",SINEMA TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=508596&extension=ts&play_token=En45VLPaEZ
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11533.png?37048" group-title="FILM",SINEMA TV AILE 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11533.png?37048" group-title="Film",SINEMA TV AILE 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=409744&extension=ts&play_token=iq6BYHZ0D3
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11928.png?44017" group-title="FILM",SINEMA TV KOMEDI 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11928.png?44017" group-title="Film",SINEMA TV KOMEDI 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=508597&extension=ts&play_token=Z4fzEHVEp3
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11926.png?47952" group-title="FILM",SINEMA TV AKSIYON 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11926.png?47952" group-title="Film",SINEMA TV AKSIYON 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=508593&extension=ts&play_token=HXvjFEZhWc
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX ACTION 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX ACTION 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668797&extension=ts&play_token=NQN7yBAvjd
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX FANTASTIC 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX FANTASTIC 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668796&extension=ts&play_token=4hyOM4DJJz
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX FAMILY 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX FAMILY 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668794&extension=ts&play_token=uHsDGmKFbc
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX ROMANTIC 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX ROMANTIC 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668793&extension=ts&play_token=EGMO8Q9rNU
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX COMEDY 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX COMEDY 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668792&extension=ts&play_token=v8oQShBDES
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX DRAMA 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX DRAMA 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668790&extension=ts&play_token=3Y3x2CVnk0
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX CUNEYT ARKIN 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX CUNEYT ARKIN 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668789&extension=ts&play_token=jbiH9UQxB1
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX ILYAS SALMAN 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX ILYAS SALMAN 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668788&extension=ts&play_token=oOsrI3x97j
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX KADIR INANIR 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX KADIR INANIR 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668787&extension=ts&play_token=9y9ANJmRI1
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX TARIK AKAN 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX TARIK AKAN 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668786&extension=ts&play_token=f5L4Pcz7TC
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX ZEKI & METIN 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX ZEKI & METIN 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668785&extension=ts&play_token=aeuYon3Gty
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX SENER SEN 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX SENER SEN 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668784&extension=ts&play_token=v4ljKE1HUg
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX YESILCAM 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX YESILCAM 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668783&extension=ts&play_token=KFN4m8guod
-#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="FILM",FILMBOX YERLI 
+#EXTINF:-1 tvg-logo="https://photo-tmdb.com/stalker_portal/misc/logos/320/15169.png?43395" group-title="Film",FILMBOX YERLI 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=668782&extension=ts&play_token=ameyEs4upV
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 1 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 1 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373927&extension=ts&play_token=gV7NkcNRMH
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 2 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 2 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373926&extension=ts&play_token=OGX1uhw9cE
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 3 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 3 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373925&extension=ts&play_token=aSAmNgfCwX
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 4 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 4 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373924&extension=ts&play_token=DAcgWzRcuh
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 5 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 5 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373923&extension=ts&play_token=yewsSkDgKh
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 6 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 6 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373922&extension=ts&play_token=mBJQVJdEKj
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 7 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 7 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373921&extension=ts&play_token=kvSFOEvsDR
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 8 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 8 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373920&extension=ts&play_token=odj5k4TIwu
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 9 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 9 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373919&extension=ts&play_token=LgOE2M5opL
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 10 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 10 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373918&extension=ts&play_token=bXvyg9UN5s
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 11 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 11 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373917&extension=ts&play_token=sjm4j6Z0s7
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 12 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 12 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373916&extension=ts&play_token=YLW0A4SXKx
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 13 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 13 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373915&extension=ts&play_token=Ymiem5NYPl
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 14 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 14 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373914&extension=ts&play_token=VcVJRj3wEf
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 15 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 15 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373913&extension=ts&play_token=YzSEVn1p20
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 16 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 16 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373912&extension=ts&play_token=qX03QDS3SR
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 17 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 17 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373911&extension=ts&play_token=B6najaMI54
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 18 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 18 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373910&extension=ts&play_token=KVBd5SYrrq
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 19 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 19 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373909&extension=ts&play_token=2szRNjJDgP
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 20 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 20 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373908&extension=ts&play_token=xMXblJ6i0I
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 21 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 21 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373907&extension=ts&play_token=XB9cGXTTAD
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 22 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 22 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373906&extension=ts&play_token=TRNBoYaW9c
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 23 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 23 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373905&extension=ts&play_token=fEAygZI0Y9
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 24 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 24 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373904&extension=ts&play_token=1zz165eA5E
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 25 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 25 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373903&extension=ts&play_token=5BhR3LbQoz
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 26 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 26 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373902&extension=ts&play_token=K6hirn6G4O
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 27 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 27 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373901&extension=ts&play_token=2y7qBAWqVU
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 28 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 28 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373900&extension=ts&play_token=iktapi2WBq
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 29 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 29 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373899&extension=ts&play_token=JVwE496nd4
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="FILM",8kGo OD 30 FİLMLER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13302.png?ver=13030" group-title="Film",8kGo OD 30 FİLMLER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=373898&extension=ts&play_token=w0PzHr7IAW
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/838.jpg?39115" group-title="MÜZİK KANALLARI ",Power Turk 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/838.jpg?39115" group-title="Muzik ",Power Turk 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8707&extension=ts&play_token=gxlgWf6bAi
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/838.jpg?74532" group-title="MÜZİK KANALLARI ",Power 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/838.jpg?74532" group-title="Muzik ",Power 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8706&extension=ts&play_token=ZmawIKZ4rh
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/838.jpg?57681" group-title="ULUSAL KANALLAR",POWER TURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/838.jpg?57681" group-title="Ulusal",POWER TURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557143&extension=ts&play_token=C49NaIJmke
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/838.jpg?57681" group-title="ULUSAL KANALLAR",POWER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/838.jpg?57681" group-title="Ulusal",POWER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557142&extension=ts&play_token=opgLv5Rg4o
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8529.jpg?14953" group-title="ULUSAL KANALLAR",KRAL POP 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8529.jpg?14953" group-title="Ulusal",KRAL POP 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557141&extension=ts&play_token=V9p6cinYum
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/877.jpg?13818" group-title="MÜZİK KANALLARI ",TRT Muzik 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/877.jpg?13818" group-title="Muzik ",TRT Muzik 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4534&extension=ts&play_token=XKw4yPwGUe
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/869.jpg?34735" group-title="MÜZİK KANALLARI ",NR1 Turk 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/869.jpg?34735" group-title="Muzik ",NR1 Turk 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8730&extension=ts&play_token=RtxNcPwxBT
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10783.png?70991" group-title="MÜZİK KANALLARI ",Kanal 58
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10783.png?70991" group-title="Muzik ",Kanal 58
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=416809&extension=ts&play_token=bYSyr9mu1H
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13987.jpg?86913" group-title="MÜZİK KANALLARI ",TEMPO TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13987.jpg?86913" group-title="Muzik ",TEMPO TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=416808&extension=ts&play_token=J2KTcMHs7T
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3211.png?85306" group-title="SPOR KANALIGOLD",GOLD: S SPORT 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868631&extension=ts&play_token=DvW9UhS0iv
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9365.png?20438" group-title="SPOR KANALIGOLD",GOLD: SMART SPORT 1 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868627&extension=ts&play_token=UiZ8MH310Y
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9365.png?20438" group-title="SPOR KANALIGOLD",GOLD: SMART SPORT 2 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868626&extension=ts&play_token=XWzowQiJXN
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14210.png?90753" group-title="SPOR KANALIGOLD",GOLD: HTSPOR 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868624&extension=ts&play_token=aiHgSTXtAE
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/840.jpg?96092" group-title="SPOR KANALIGOLD",GOLD: TRTSPOR 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868621&extension=ts&play_token=cdw78EJvpV
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1934.png?34558" group-title="SPOR KANALIGOLD",GOLD: EUROSPORT 1 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868620&extension=ts&play_token=AD6IAdoDN0
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/627.jpg?80761" group-title="SPOR KANALIGOLD",GOLD: EUROSPORT 2 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868619&extension=ts&play_token=iA5zMSbeFb
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/908.png?8337" group-title="SPOR KANALIGOLD",GOLD: TRT SPOR SD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868613&extension=ts&play_token=aHM4mNxACi
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/840.jpg?14743" group-title="SPOR KANALIGOLD",GOLD: TRT SPOR YILDIZ SD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868612&extension=ts&play_token=xii6mAGDTD
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/8184.jpg?14009" group-title="SPOR KANALIGOLD",GOLD: A SPOR SD
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868611&extension=ts&play_token=YgTW41HTqS
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9365.png?84327" group-title="SPOR KANALIGOLD",GOLD: SMART SPORT 1 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868609&extension=ts&play_token=tz48yxYorg
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9365.png?ver=64189" group-title="SPOR KANALIGOLD",GOLD: SMART SPORT 2 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=868608&extension=ts&play_token=2Jtk43K8DB
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1366.png?ver=16866" group-title="SPOR KANALIVIP",TR VIP: 8kGo 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1366.png?ver=16866" group-title="Spor",TR VIP: 8kGo 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401288&extension=ts&play_token=gnS8T8sMAp
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/532.png?78788" group-title="SPOR KANALIVIP",TR VIP: 8kGo 2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/532.png?78788" group-title="Spor",TR VIP: 8kGo 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401286&extension=ts&play_token=Bu08yl1HiY
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/533.png?36077" group-title="SPOR KANALIVIP",TR VIP: 8kGo 3 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/533.png?36077" group-title="Spor",TR VIP: 8kGo 3 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401287&extension=ts&play_token=45pRhqOce5
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/540.png?79100" group-title="SPOR KANALIVIP",TR VIP: 8kGo 4 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/540.png?79100" group-title="Spor",TR VIP: 8kGo 4 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401291&extension=ts&play_token=e8gXYv5lMU
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11550.jpg?40616" group-title="SPOR KANALIVIP",TR VIP: 8kGo MAX 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11550.jpg?40616" group-title="Spor",TR VIP: 8kGo MAX 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401292&extension=ts&play_token=10bN5sEDQT
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11550.jpg?79087" group-title="SPOR KANALIVIP",TR VIP: 8kGo MAX 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11550.jpg?79087" group-title="Spor",TR VIP: 8kGo MAX 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401297&extension=ts&play_token=KxSbbCgthb
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11551.jpg?35041" group-title="SPOR KANALIVIP",TR VIP: 8kGo MAX 2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11551.jpg?35041" group-title="Spor",TR VIP: 8kGo MAX 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401293&extension=ts&play_token=xcg45ZHfLc
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11551.jpg?8118" group-title="SPOR KANALIVIP",TR VIP: 8kGo MAX 2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11551.jpg?8118" group-title="Spor",TR VIP: 8kGo MAX 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401298&extension=ts&play_token=Ok7iPxYpg9
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2292.jpg?1484" group-title="SPOR KANALIVIP",TR VIP: SPOR SMART 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2292.jpg?1484" group-title="Spor",TR VIP: SPOR SMART 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401274&extension=ts&play_token=hmpGcRWZYl
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2292.jpg?55337" group-title="SPOR KANALIVIP",TR VIP: SPOR SMART 2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2292.jpg?55337" group-title="Spor",TR VIP: SPOR SMART 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=401284&extension=ts&play_token=pKyOaRBsrh
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6563.jpg?74585" group-title="BELGESEL",Dmax Turk 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6563.jpg?74585" group-title="Belgesel",Dmax Turk 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=19985&extension=ts&play_token=xH2xqrKm5r
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1439.jpg?34415" group-title="BELGESEL",VIASAT HISTORY
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1439.jpg?34415" group-title="Belgesel",VIASAT HISTORY
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200353&extension=ts&play_token=ak1RZqJyg0
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/720.jpg?3859" group-title="BELGESEL",VIASAT EXPLORE 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/720.jpg?3859" group-title="Belgesel",VIASAT EXPLORE 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=587195&extension=ts&play_token=6TCRBIxqrh
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7937.jpg?76162" group-title="BELGESEL",DISCOVERY ID 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7937.jpg?76162" group-title="Belgesel",DISCOVERY ID 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200348&extension=ts&play_token=YBAdp8FGzq
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/60.jpg?10428" group-title="BELGESEL",NAT GEO 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/60.jpg?10428" group-title="Belgesel",NAT GEO 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200362&extension=ts&play_token=zxuC3Z7UoC
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/735.jpg?24850" group-title="BELGESEL",NAT GEO WILD
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/735.jpg?24850" group-title="Belgesel",NAT GEO WILD
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200363&extension=ts&play_token=Wfutr37cHp
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3982.png?97462" group-title="BELGESEL",BBC EARTH
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3982.png?97462" group-title="Belgesel",BBC EARTH
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200352&extension=ts&play_token=706rpGO6PS
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?90113" group-title="BELGESEL",HISTORY 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/621.jpg?90113" group-title="Belgesel",HISTORY 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=587194&extension=ts&play_token=e57YMrO07i
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/604.png?63458" group-title="BELGESEL",TLC 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/604.png?63458" group-title="Belgesel",TLC 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=157588&extension=ts&play_token=K0dCHBJicQ
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/910.jpg?43027" group-title="BELGESEL",TRT BELGESEL
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/910.jpg?43027" group-title="Belgesel",TRT BELGESEL
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3389&extension=ts&play_token=PnOsjNCN9H
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/604.png?68838" group-title="BELGESEL",TLC 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/604.png?68838" group-title="Belgesel",TLC 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=281702&extension=ts&play_token=aKbsZrr7Pm
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/626.png?63163" group-title="BELGESEL",ANIMAL PLANET
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/626.png?63163" group-title="Belgesel",ANIMAL PLANET
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200355&extension=ts&play_token=C6JkUxCuRA
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6088.jpg?30833" group-title="BELGESEL",Love Nature  
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/6088.jpg?30833" group-title="Belgesel",Love Nature  
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=736326&extension=ts&play_token=VKlYGH0kFo
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="FILM" ",AKSIYON 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="Film" ",AKSIYON 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275555&extension=ts&play_token=BbF3r8bw7o
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="FILM" ",AKSIYON 2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="Film" ",AKSIYON 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275554&extension=ts&play_token=OnNqa4ssRA
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="FILM" ",AKSIYON 3 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="Film" ",AKSIYON 3 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275553&extension=ts&play_token=QU7r6URZrk
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="FILM" ",TRTBELGESEL
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="Film" ",TRTBELGESEL
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275550&extension=ts&play_token=yPElqMB2sf
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="FILM" ",BILIMKURGU 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="Film" ",BILIMKURGU 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275549&extension=ts&play_token=sS6qnbf9WS
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="FILM" ",MARVEL 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="Film" ",MARVEL 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275545&extension=ts&play_token=qOEYLQZfmH
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="FILM" ",SINEMA TURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="Film" ",SINEMA TURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275544&extension=ts&play_token=wA6QY45vj9
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="FILM" ",SHOWTURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="Film" ",SHOWTURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275541&extension=ts&play_token=mUAyQDL72Y
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="FILM" ",VIZYON 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="Film" ",VIZYON 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275540&extension=ts&play_token=JWxABnpL0I
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="FILM" ",VIZYON 2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13870.png?ver=89063" group-title="TR| group-title="Film" ",VIZYON 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1275539&extension=ts&play_token=Ggsjm8WaZW
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/882.jpg?90952" group-title="ULUSAL KANALLAR",ATV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/882.jpg?90952" group-title="Ulusal",ATV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557174&extension=ts&play_token=blg57PSz
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2318.jpg?44314" group-title="ULUSAL KANALLAR",SHOW TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2318.jpg?44314" group-title="Ulusal",SHOW TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557173&extension=ts&play_token=qRbrNEZNpq
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14861.png?82039" group-title="ULUSAL KANALLAR",NOW 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/14861.png?82039" group-title="Ulusal",NOW 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557172&extension=ts&play_token=KouOoti5dF
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/833.jpg?6672" group-title="ULUSAL KANALLAR",KANAL D 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/833.jpg?6672" group-title="Ulusal",KANAL D 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557171&extension=ts&play_token=jL4ACFfIWu
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/894.jpg?96659" group-title="ULUSAL KANALLAR",KANAL 7 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/894.jpg?96659" group-title="Ulusal",KANAL 7 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557170&extension=ts&play_token=1VkVjzYZZE
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13159.png?11651" group-title="ULUSAL KANALLAR",STAR TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13159.png?11651" group-title="Ulusal",STAR TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557169&extension=ts&play_token=ypWCMk2TQr
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7841.jpg?95322" group-title="ULUSAL KANALLAR",TV8 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/7841.jpg?95322" group-title="Ulusal",TV8 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557168&extension=ts&play_token=TmP62PfVph
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/858.jpg?ver=41996" group-title="ULUSAL KANALLAR",A2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/858.jpg?ver=41996" group-title="Ulusal",A2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557167&extension=ts&play_token=qGXotS3kZK
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/889.jpg?92875" group-title="ULUSAL KANALLAR",TEVE 2 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/889.jpg?92875" group-title="Ulusal",TEVE 2 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557166&extension=ts&play_token=YAFuHU67Eg
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/920.jpg?20134" group-title="HABER",Kanal T
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/920.jpg?20134" group-title="Haber",Kanal T
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3399&extension=ts&play_token=lLpbowVq6z
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/879.jpg?94821" group-title="ULUSAL KANALLAR",TRT 1 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/879.jpg?94821" group-title="Ulusal",TRT 1 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557165&extension=ts&play_token=rWI5OGyBKW
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/909.png?36096" group-title="ULUSAL KANALLAR",TRT AVAZ 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/909.png?36096" group-title="Ulusal",TRT AVAZ 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557164&extension=ts&play_token=juuymeYJO2
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11516.jpg?18013" group-title="ULUSAL KANALLAR",TRT DIYANET TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/11516.jpg?18013" group-title="Ulusal",TRT DIYANET TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557163&extension=ts&play_token=5ePgl4ImCQ
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/918.png?59426" group-title="ULUSAL KANALLAR",TRT TURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/918.png?59426" group-title="Ulusal",TRT TURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557162&extension=ts&play_token=F6cLrMw9lt
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/486.png?24038" group-title="ULUSAL KANALLAR",TRT WORLD 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/486.png?24038" group-title="Ulusal",TRT WORLD 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557161&extension=ts&play_token=2XyKtzhGaN
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/873.jpg?73393" group-title="ULUSAL KANALLAR",TRT ÇOCUK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/873.jpg?73393" group-title="Ulusal",TRT ÇOCUK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557159&extension=ts&play_token=Y0YdcDuvQh
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/910.jpg?51586" group-title="ULUSAL KANALLAR",TRT BELGESEL
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/910.jpg?51586" group-title="Ulusal",TRT BELGESEL
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557157&extension=ts&play_token=jdqULm7mX8
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/877.jpg?35079" group-title="ULUSAL KANALLAR",TRT MUZIK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/877.jpg?35079" group-title="Ulusal",TRT MUZIK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557156&extension=ts&play_token=RQzi6Xv7YH
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/908.png?7805" group-title="ULUSAL KANALLAR",TRT SPORT 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/908.png?7805" group-title="Ulusal",TRT SPORT 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557155&extension=ts&play_token=Q5cIcsT6mX
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/859.jpg?5660" group-title="ULUSAL KANALLAR",TV8.5 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/859.jpg?5660" group-title="Ulusal",TV8.5 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557151&extension=ts&play_token=QfWk622sPL
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/915.png?85732" group-title="ULUSAL KANALLAR",BRT 1 KKTC 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557149&extension=ts&play_token=EPGaQxHWTv
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/915.png?42440" group-title="ULUSAL KANALLAR",BRT 2 KKTC 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557148&extension=ts&play_token=nE0XeUqDS6
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/935.jpg?30397" group-title="ULUSAL KANALLAR",SAT 7 TURK 
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557146&extension=ts&play_token=xCssMYvgZm
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13961.jpg?36842" group-title="HABER",CAN ISMER TV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13961.jpg?36842" group-title="Haber",CAN ISMER TV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1379461&extension=ts&play_token=W4DoqSbAQz
 #EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13960.jpg?11350"  ,TV 52
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1379453&extension=ts&play_token=NHSvs1lDMb
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/955.jpg?2432"  group-title="BELGESEL",HALKTV
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/955.jpg?2432"  group-title="Belgesel",HALKTV
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3443&extension=ts&play_token=Q7vYgLT6SD
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/853.jpg?59571" group-title="ULUSAL KANALLAR",Ulusal Kanal
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/853.jpg?59571" group-title="Ulusal",Ulusal Kanal
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8722&extension=ts&play_token=v8j15KCAAB
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1871.jpg?25415" group-title="HABER",EKOTURK
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/1871.jpg?25415" group-title="Haber",EKOTURK
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557145&extension=ts&play_token=9O0nrdy2C4
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2371.png?40538" group-title="HABER",SOZCUTV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/2371.png?40538" group-title="Haber",SOZCUTV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=475740&extension=ts&play_token=B5YhbAYy6D
-#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="HABER",TV100  
+#EXTINF:-1 tvg-logo="https://i.ibb.co/bLpTdYZ/tv100.png" group-title="Haber",TV100  
 https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3830.jpg?77989" group-title="HABER",TV100 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/3830.jpg?77989" group-title="Haber",TV100 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=1713570&extension=ts&play_token=qnOL2avnUs
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/891.jpg?43148" group-title="HABER",AHABER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/891.jpg?43148" group-title="Haber",AHABER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=4540&extension=ts&play_token=0kq9pdSaGO
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/829.jpg?ver=46819" group-title="HABER",NTV 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/829.jpg?ver=46819" group-title="Haber",NTV 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8703&extension=ts&play_token=emfnpDztAU
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13071.jpg?30050" group-title="HABER",A Para 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/13071.jpg?30050" group-title="Haber",A Para 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3382&extension=ts&play_token=7WWXTCgVCP
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?69687" group-title="HABER",Haber Global
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?69687" group-title="Haber",Haber Global
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=9100&extension=ts&play_token=A7PDhwRhoJ
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?ver=33660" group-title="HABER",HABERGLOBAL 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?ver=33660" group-title="Haber",HABERGLOBAL 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=282379&extension=ts&play_token=BSnTrBwP2X
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?79565" group-title="ULUSAL KANALLAR",HABERGLOBAL 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?79565" group-title="Ulusal",HABERGLOBAL 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557140&extension=ts&play_token=E3jkzeV96Z
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?20769" group-title="HABER",HABERGLOBAL 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?20769" group-title="Haber",HABERGLOBAL 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=200343&extension=ts&play_token=x7HMJ9x0
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?96749" group-title="HABER",CNNTURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?96749" group-title="Haber",CNNTURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=282380&extension=ts&play_token=V7wkWi6wr0
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10901.png?56623" group-title="HABER",HABERTURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/10901.png?56623" group-title="Haber",HABERTURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557153&extension=ts&play_token=MAOHT6sYSx
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?14803" group-title="HABER",HABERTURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/9795.jpg?14803" group-title="Haber",HABERTURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8694&extension=ts&play_token=ab7lsoHgzl
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?96749" group-title="HABER",CNNTURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?96749" group-title="Haber",CNNTURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557144&extension=ts&play_token=5NEWoykh0p
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/751.png?13852" group-title="HABER",CNNTURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/751.png?13852" group-title="Haber",CNNTURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=8699&extension=ts&play_token=omy77HZ0Lu
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?96749" group-title="HABER",CNNTURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?96749" group-title="Haber",CNNTURK 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=282380&extension=ts&play_token=V7wkWi6wr0
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/948.jpg?15506" group-title="HABER",TRTHABER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/948.jpg?15506" group-title="Haber",TRTHABER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3424&extension=ts&play_token=61dI7ReiVe
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12043.png?69095" group-title="HABER", TRTHABER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12043.png?69095" group-title="Haber", TRTHABER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=557160&extension=ts&play_token=RZj8WzC8GI
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12043.png?61440" group-title="HABER", TRTHABER 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/12043.png?61440" group-title="Haber", TRTHABER 
 http://204.52.191.254:80/play/live.php?mac=00:1A:79:76:D0:D3&stream=3387&extension=ts&play_token=7Z1PDNCuUT
-#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?96749" group-title="HABER",CNNTURK 
+#EXTINF:-1 tvg-logo="http://photo-tmdb.com/stalker_portal/misc/logos/320/234.png?96749" group-title="Haber",CNNTURK 
 http://85.117.61.84/cnnturk/index.m3u8master.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png" group-title="HABER",HABER TÜRK
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png" group-title="Haber",HABER TÜRK
 https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b
-#EXTINF:-1 tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png" group-title="HABER",HABERTURK
+#EXTINF:-1 tvg-logo="https://i.ibb.co/wdwm0fn/haberturk.png" group-title="Haber",HABERTURK
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv.m3u8
-#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/9c7MvWX/ntv.png" group-title="HABER",NTV
+#EXTINF:-1 tvg-id="" tvg-logo="https://i.ibb.co/9c7MvWX/ntv.png" group-title="Haber",NTV
 http://dygvideo.dygdigital.com/live/hls/ntv4puhu?m3u8
-#EXTINF:-1 tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/59f19761cfef0b221f7da846" group-title="HABER",AHABER
+#EXTINF:-1 tvg-logo="https://www.dsmart.com.tr/epg/images/0x60/59f19761cfef0b221f7da846" group-title="Haber",AHABER
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
-#EXTINF:-1 tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="HABER",TRTHABER 
+#EXTINF:-1 tvg-logo="https://i.ibb.co/Bt6frts/trthaber.png" group-title="Haber",TRTHABER 
 https://tv-trthaber.medya.trt.com.tr/master.m3u8
